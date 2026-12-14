@@ -1,6 +1,6 @@
 # Python package
 
-`edx_days`, Python 3.9 or newer, no dependencies.
+`edx_days`, Python 3.10 or newer, no dependencies.
 
 | Function | Returns |
 | --- | --- |

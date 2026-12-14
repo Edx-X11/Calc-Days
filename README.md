@@ -52,7 +52,7 @@ $ days progress
 $ days next friday --json
 ```
 
-With no arguments it asks for a date, as the original script did. `python3 main.py …` still works without installing. Python 3.9 or newer, nothing else needed.
+With no arguments it asks for a date, as the original script did. `python3 main.py …` still works without installing. Python 3.10 or newer, nothing else needed.
 
 ## The Python package
 

@@ -9,7 +9,7 @@ description = "Read a date written any way you'd say it, and count the days arou
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Maddie/Matta (E_DX)" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent"]
 
 [project.urls]
