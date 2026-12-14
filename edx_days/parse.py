@@ -26,7 +26,7 @@ ORDINALS = {"first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth
             "ninth": 9, "tenth": 10, "eleventh": 11, "twelfth": 12, "thirteenth": 13, "fourteenth": 14,
             "fifteenth": 15, "sixteenth": 16, "seventeenth": 17, "eighteenth": 18, "nineteenth": 19,
             "twentieth": 20, "thirtieth": 30}
-WORDS = {w: i for i, w in enumerate(UNITS)} | TENS | ORDINALS | {"oh": 0, "a": 1, "an": 1}
+WORDS = {**{w: i for i, w in enumerate(UNITS)}, **TENS, **ORDINALS, "oh": 0, "a": 1, "an": 1}   # not dict | dict: the terminal edition runs on Python 3.8 (Windows 7)
 
 # Days with a fixed date, by name: (month, day). Easter moves, so it's worked out.
 NAMED_DAYS = {
