@@ -6,12 +6,16 @@
 A website, and a Python package and <code>days</code> command with no dependencies. Themed with <a href="https://github.com/Edx-X11/E_DX-Rose">E_DX Rose</a>.</p>
 
 <p align="center">
-<a href="https://github.com/Edx-X11/Calc-Days/actions/workflows/ci.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/Edx-X11/Calc-Days/ci.yml?branch=main&style=for-the-badge&labelColor=160c12&color=8fd6a5&label=build"></a>
+<a href="https://github.com/Edx-X11/EDX-Days/actions/workflows/ci.yml"><img alt="Build" src="https://img.shields.io/github/actions/workflow/status/Edx-X11/EDX-Days/ci.yml?branch=main&style=for-the-badge&labelColor=160c12&color=8fd6a5&label=build"></a>
 <a href="https://days.etworks.xyz/"><img alt="Website" src="https://img.shields.io/badge/website-days.etworks.xyz-e7a3ad?style=for-the-badge&labelColor=160c12"></a>
-<a href="https://github.com/Edx-X11/Calc-Days/wiki"><img alt="Wiki" src="https://img.shields.io/badge/wiki-read%20me-f3c1c9?style=for-the-badge&labelColor=160c12"></a>
+<a href="https://github.com/Edx-X11/EDX-Days/wiki"><img alt="Wiki" src="https://img.shields.io/badge/wiki-read%20me-f3c1c9?style=for-the-badge&labelColor=160c12"></a>
 </p>
 
 ![EDX Days: the year ring and the date reader](docs/screenshot.png)
+
+## Download
+
+**[Get the latest release](https://github.com/Edx-X11/EDX-Days/releases/latest)**: apps for Windows, macOS and Linux (AppImage, .deb, .rpm, Flatpak, Snap), plus terminal editions that run as far back as Windows 7. See the wiki's [Apps](https://github.com/Edx-X11/EDX-Days/wiki/Apps) page for which file to pick.
 
 ## What it reads
 
@@ -36,7 +40,7 @@ A website, and a Python package and <code>days</code> command with no dependenci
 ## The `days` command
 
 ```sh
-pip install git+https://github.com/Edx-X11/Calc-Days
+pip install git+https://github.com/Edx-X11/EDX-Days
 ```
 
 ```text
@@ -73,11 +77,11 @@ The website's `site/static/days.js` is a line-by-line twin of the Python package
 
 ## In VRChat
 
-**EDX Days for VRChat** (VCC listing `https://days.etworks.xyz/vpm.json`, built from [`vrchat/`](vrchat)): a Days Board with a year ring and countdowns you choose, **EDX Seasonal** to switch objects on by date (Christmas decorations, Halloween pumpkins, Easter eggs), and `EDXDays` date maths for your own scripts (`using RBI.Days;`). Each player's own clock is used. Every push checks the C# against `spec/count-vectors.json`, Easter from 1583 to 3000 and .NET's calendar. See [the wiki](https://github.com/Edx-X11/Calc-Days/wiki/VRChat).
+**EDX Days for VRChat** (VCC listing `https://days.etworks.xyz/vpm.json`, built from [`vrchat/`](vrchat)): a Days Board with a year ring and countdowns you choose, **EDX Seasonal** to switch objects on by date (Christmas decorations, Halloween pumpkins, Easter eggs), and `EDXDays` date maths for your own scripts (`using RBI.Days;`). Each player's own clock is used. Every push checks the C# against `spec/count-vectors.json`, Easter from 1583 to 3000 and .NET's calendar. See [the wiki](https://github.com/Edx-X11/EDX-Days/wiki/VRChat).
 
 ## Releases
 
-Releases happen on their own when a new version reaches `main`. Bumping the version in `pyproject.toml` (with its `CHANGELOG.md` entry) publishes the wheel and source package. Bumping a VRChat package's version publishes its VCC zip and .unitypackage. Both appear on the [Releases page](https://github.com/Edx-X11/Calc-Days/releases).
+Releases happen on their own when a new version reaches `main`. Bumping the version in `pyproject.toml` (with its `CHANGELOG.md` entry) publishes the wheel and source package. Bumping a VRChat package's version publishes its VCC zip and .unitypackage. Both appear on the [Releases page](https://github.com/Edx-X11/EDX-Days/releases).
 
 ## Licence
 

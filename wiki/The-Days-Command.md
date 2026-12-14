@@ -1,6 +1,6 @@
 # The days command
 
-Install with `pip install git+https://github.com/Edx-X11/Calc-Days`, or run `python3 main.py` in the folder.
+Install with `pip install git+https://github.com/Edx-X11/EDX-Days`, or run `python3 main.py` in the folder.
 
 | Command | Gives |
 | --- | --- |

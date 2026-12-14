@@ -1,0 +1,31 @@
+# Flatpak: wraps the app built for the .deb (the workflow copies it here as edx-days.deb).
+app-id: xyz.etworks.days
+runtime: org.gnome.Platform
+runtime-version: '47'
+sdk: org.gnome.Sdk
+command: edx-days
+finish-args:
+  - --share=ipc
+  - --share=network
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+modules:
+  - name: edx-days
+    buildsystem: simple
+    sources:
+      - type: file
+        path: edx-days.deb
+      - type: file
+        path: xyz.etworks.days.desktop
+      - type: file
+        path: xyz.etworks.days.metainfo.xml
+      - type: file
+        path: icon-512.png
+    build-commands:
+      - ar -x edx-days.deb
+      - tar -xf data.tar.*
+      - install -Dm755 usr/bin/edx-days /app/bin/edx-days
+      - install -Dm644 xyz.etworks.days.desktop /app/share/applications/xyz.etworks.days.desktop
+      - install -Dm644 xyz.etworks.days.metainfo.xml /app/share/metainfo/xyz.etworks.days.metainfo.xml
+      - install -Dm644 icon-512.png /app/share/icons/hicolor/512x512/apps/xyz.etworks.days.png

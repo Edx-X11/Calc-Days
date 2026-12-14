@@ -1,0 +1,256 @@
+name: Apps
+
+# Builds EDX Days as an app for every desktop, and attaches them to the release for the version in
+# pyproject.toml (made by the Release workflow). Runs when that version changes on main, or by hand for any version.
+# Pull requests that touch the app build everything too, as a check, without publishing.
+#   Windows 10/11   installer (.exe), .msi, and a portable .zip
+#   Windows 7/8     the terminal edition (Python 3.8 build, 32 and 64 bit)
+#   macOS           one .dmg for Intel and Apple Silicon (macOS 10.15 or newer)
+#   Linux           .AppImage, .deb, .rpm, .flatpak, .snap and a plain .tar.gz for any distro
+#   Terminal        a one-file terminal edition for Windows, Linux and macOS
+on:
+  push:
+    branches: [main]
+    paths: ['pyproject.toml']
+  pull_request:
+    paths: ['app/**', '.github/workflows/apps.yml']
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Version to build and attach (e.g. 2.0.0). Empty = the one in pyproject.toml.'
+        required: false
+
+permissions:
+  contents: write
+
+env:
+  SLUG: edx-days
+  PRODUCT: EDX Days
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - id: v
+        run: |
+          v="${{ github.event.inputs.version }}"
+          [ -z "$v" ] && v="$(python3 -c "import tomllib;print(tomllib.load(open('pyproject.toml','rb'))['project']['version'])")"
+          echo "version=${v#v}" >> "$GITHUB_OUTPUT"
+      - name: Website into the app, version stamped
+        run: python3 app/prepare.py "${{ steps.v.outputs.version }}"
+      - name: Icons for every platform
+        run: npx --yes @tauri-apps/cli@^2 icon app/icon.png -o app/src-tauri/icons
+      - uses: actions/upload-artifact@v4
+        with:
+          name: app-source
+          path: app/
+
+  desktop:
+    needs: prepare
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            name: windows
+          - os: ubuntu-22.04
+            name: linux
+          - os: macos-15
+            name: macos
+            target: universal-apple-darwin
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with:
+          name: app-source
+          path: app/
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: ${{ matrix.name == 'macos' && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
+      - name: Linux build tools
+        if: matrix.name == 'linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libappindicator3-dev librsvg2-dev patchelf libssl-dev libxdo-dev build-essential file rpm
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/src-tauri
+      - name: Build
+        shell: bash
+        working-directory: app/src-tauri
+        env:
+          NO_STRIP: 'true'
+        run: |
+          if [ -n "${{ matrix.target }}" ]; then npx --yes @tauri-apps/cli@^2 build --target "${{ matrix.target }}"; else npx --yes @tauri-apps/cli@^2 build; fi
+      - name: Collect with clear names
+        shell: bash
+        run: |
+          v="${{ needs.prepare.outputs.version }}"; n="$(echo "$PRODUCT" | tr ' ' '-')"
+          mkdir -p out
+          b=app/src-tauri/target
+          case "${{ matrix.name }}" in
+            windows)
+              cp $b/release/bundle/nsis/*.exe "out/$n-$v-windows-x64-setup.exe"
+              cp $b/release/bundle/msi/*.msi "out/$n-$v-windows-x64.msi"
+              mkdir -p "portable/$n"; cp "$b/release/$SLUG.exe" "portable/$n/$n.exe"; cp LICENSE "portable/$n/"
+              printf '%s\r\n' "$PRODUCT $v, portable: run $n.exe from anywhere, nothing is installed." "Needs Microsoft Edge WebView2, built into Windows 10 and 11." > "portable/$n/README.txt"
+              (cd portable && 7z a -tzip "../out/$n-$v-windows-x64-portable.zip" "$n" >/dev/null) ;;
+            linux)
+              cp $b/release/bundle/appimage/*.AppImage "out/$n-$v-linux-x86_64.AppImage"
+              cp $b/release/bundle/deb/*.deb "out/$n-$v-linux-amd64.deb"
+              cp $b/release/bundle/rpm/*.rpm "out/$n-$v-linux-x86_64.rpm"
+              mkdir -p "any/$n"; cp "$b/release/$SLUG" "any/$n/"; cp LICENSE app/icon.png "any/$n/"
+              printf '%s\n' "$PRODUCT $v for any Linux: run ./$SLUG" "Needs WebKitGTK 4.1 (libwebkit2gtk-4.1), which most desktops already have." > "any/$n/README.txt"
+              tar -C any -czf "out/$n-$v-linux-x86_64.tar.gz" "$n" ;;
+            macos)
+              cp $b/${{ matrix.target }}/release/bundle/dmg/*.dmg "out/$n-$v-macos-universal.dmg" ;;
+          esac
+          ls -l out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ matrix.name }}
+          path: out/
+
+  flatpak:
+    needs: [prepare, desktop]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    container:
+      image: bilelmoussaoui/flatpak-github-actions:gnome-47
+      options: --privileged
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with:
+          name: desktop-linux
+          path: linux-out/
+      - name: Gather the pieces
+        run: |
+          cp linux-out/*.deb "app/linux/$SLUG.deb"
+          cp app/icon-512.png app/linux/icon-512.png
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          manifest-path: app/linux/xyz.etworks.days.yml
+          bundle: edx-days.flatpak
+          cache-key: flatpak-${{ github.sha }}
+          upload-artifact: false
+      - name: Name it
+        run: |
+          mkdir -p out
+          mv edx-days.flatpak "out/$(echo "$PRODUCT" | tr ' ' '-')-${{ needs.prepare.outputs.version }}-linux-x86_64.flatpak"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-flatpak
+          path: out/
+
+  snap:
+    needs: [prepare, desktop]
+    if: always() && needs.prepare.result == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/download-artifact@v5
+        with:
+          name: desktop-linux
+          path: linux-out/
+      - name: Gather the pieces
+        run: |
+          cp linux-out/*.deb "app/snap/$SLUG.deb"
+          cp app/linux/xyz.etworks.days.desktop app/snap/
+          mkdir -p app/snap/snap/gui
+          cp app/icon-512.png "app/snap/snap/gui/$SLUG.png"
+          sed -i "s/^version: .*/version: '${{ needs.prepare.outputs.version }}'/" app/snap/snap/snapcraft.yaml
+      - uses: snapcore/action-build@v1
+        id: snap
+        with:
+          path: app/snap
+      - name: Name it
+        run: |
+          mkdir -p out
+          cp "${{ steps.snap.outputs.snap }}" "out/$(echo "$PRODUCT" | tr ' ' '-')-${{ needs.prepare.outputs.version }}-linux-amd64.snap"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: desktop-snap
+          path: out/
+
+  terminal:
+    needs: prepare
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-2022
+            python: '3.8'
+            arch: x86
+            name: windows-7-x86
+          - os: windows-2022
+            python: '3.8'
+            arch: x64
+            name: windows-7-x64
+          - os: ubuntu-22.04
+            python: '3.12'
+            arch: x64
+            name: linux-x86_64
+          - os: macos-15
+            python: '3.12'
+            arch: arm64
+            name: macos-arm64
+          - os: macos-15-intel
+            python: '3.12'
+            arch: x64
+            name: macos-intel
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+          architecture: ${{ matrix.arch }}
+      - name: Build the terminal edition
+        shell: bash
+        run: |
+          python -m pip install --quiet pyinstaller
+          python -m unittest discover -s tests -q
+          python -m PyInstaller --onefile --name "$SLUG-terminal" --console main.py
+          v="${{ needs.prepare.outputs.version }}"; n="$(echo "$PRODUCT" | tr ' ' '-')"
+          mkdir -p out
+          if [ -f "dist/$SLUG-terminal.exe" ]; then cp "dist/$SLUG-terminal.exe" "out/$n-$v-terminal-${{ matrix.name }}.exe"
+          else cp "dist/$SLUG-terminal" "out/$n-$v-terminal-${{ matrix.name }}"; chmod +x out/*; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: terminal-${{ matrix.name }}
+          path: out/
+
+  publish:
+    needs: [prepare, desktop, flatpak, snap, terminal]
+    if: always() && needs.prepare.result == 'success' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v5
+        with:
+          path: all/
+          pattern: '[dtm]*-*'
+          merge-multiple: true
+      - name: Attach to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag="v${{ needs.prepare.outputs.version }}"
+          find all -maxdepth 1 -type f | sort
+          (cd all && sha256sum $(find . -maxdepth 1 -type f -printf '%f\n' | sort) > SHA256SUMS-apps.txt)
+          for i in $(seq 1 40); do gh release view "$tag" >/dev/null 2>&1 && break; echo "Waiting for release $tag..."; sleep 30; done
+          find all -maxdepth 1 -type f -print0 | xargs -0 gh release upload "$tag" --clobber
