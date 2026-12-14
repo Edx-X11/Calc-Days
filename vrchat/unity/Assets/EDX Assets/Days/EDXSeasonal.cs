@@ -14,73 +14,77 @@
 using UdonSharp;
 using UnityEngine;
 using VRC.Udon;
+using RBI.Core;
 
-[UdonBehaviourSyncMode(BehaviourSyncMode.None)]
-public class EDXSeasonal : UdonSharpBehaviour
+namespace RBI.Days
 {
-    [Header("What to switch")]
-    public GameObject[] inSeasonObjects;
-    public GameObject[] outsideSeasonObjects;
-
-    [Header("When (both days included)")]
-    [Range(1, 12)] public int fromMonth = 12;
-    [Range(1, 31)] public int fromDay = 1;
-    [Range(1, 12)] public int toMonth = 1;
-    [Range(1, 31)] public int toDay = 6;
-
-    [Header("Or around Easter")]
-    public bool aroundEaster;
-    [Tooltip("Days before Easter Sunday the season starts (2 = Good Friday).")]
-    public int daysBeforeEaster = 2;
-    [Tooltip("Days after Easter Sunday the season ends (1 = Easter Monday).")]
-    public int daysAfterEaster = 1;
-
-    [Header("Events")]
-    public UdonBehaviour[] listeners;
-    public string seasonStartEvent = "_OnSeasonStart";
-    public string seasonEndEvent = "_OnSeasonEnd";
-
-    [System.NonSerialized] public bool inSeason;
-    private bool _known;
-    private int _checkedKey;
-
-    private void Start()
+    [UdonBehaviourSyncMode(BehaviourSyncMode.None)]
+    public class EDXSeasonal : UdonSharpBehaviour
     {
-        _Check();
-        SendCustomEventDelayedSeconds(nameof(_Tick), 30f);
-    }
+        [Header("What to switch")]
+        public GameObject[] inSeasonObjects;
+        public GameObject[] outsideSeasonObjects;
 
-    public void _Tick()
-    {
-        System.DateTime now = System.DateTime.Now;
-        if (EDXDays.Key(now.Year, now.Month, now.Day) != _checkedKey) _Check();
-        SendCustomEventDelayedSeconds(nameof(_Tick), 30f);
-    }
+        [Header("When (both days included)")]
+        [Range(1, 12)] public int fromMonth = 12;
+        [Range(1, 31)] public int fromDay = 1;
+        [Range(1, 12)] public int toMonth = 1;
+        [Range(1, 31)] public int toDay = 6;
 
-    /// Checks the date now and switches if the season has started or ended.
-    public void _Check()
-    {
-        System.DateTime now = System.DateTime.Now;
-        _checkedKey = EDXDays.Key(now.Year, now.Month, now.Day);
-        bool on = _IsInSeason(_checkedKey);
-        if (_known && on == inSeason) return;
-        bool changed = _known;
-        _known = true;
-        inSeason = on;
-        SetAll(inSeasonObjects, on);
-        SetAll(outsideSeasonObjects, !on);
-        if (changed || on) EDXEvents.Send(listeners, on ? seasonStartEvent : seasonEndEvent);
-    }
+        [Header("Or around Easter")]
+        public bool aroundEaster;
+        [Tooltip("Days before Easter Sunday the season starts (2 = Good Friday).")]
+        public int daysBeforeEaster = 2;
+        [Tooltip("Days after Easter Sunday the season ends (1 = Easter Monday).")]
+        public int daysAfterEaster = 1;
 
-    /// Whether a date (yyyymmdd) is in this season.
-    public bool _IsInSeason(int key)
-    {
-        return SeasonRules.InSeason(key, aroundEaster, fromMonth, fromDay, toMonth, toDay, daysBeforeEaster, daysAfterEaster);
-    }
+        [Header("Events")]
+        public UdonBehaviour[] listeners;
+        public string seasonStartEvent = "_OnSeasonStart";
+        public string seasonEndEvent = "_OnSeasonEnd";
 
-    private void SetAll(GameObject[] objects, bool active)
-    {
-        if (objects == null) return;
-        for (int i = 0; i < objects.Length; i++) if (objects[i] != null) objects[i].SetActive(active);
+        [System.NonSerialized] public bool inSeason;
+        private bool _known;
+        private int _checkedKey;
+
+        private void Start()
+        {
+            _Check();
+            SendCustomEventDelayedSeconds(nameof(_Tick), 30f);
+        }
+
+        public void _Tick()
+        {
+            System.DateTime now = System.DateTime.Now;
+            if (EDXDays.Key(now.Year, now.Month, now.Day) != _checkedKey) _Check();
+            SendCustomEventDelayedSeconds(nameof(_Tick), 30f);
+        }
+
+        /// Checks the date now and switches if the season has started or ended.
+        public void _Check()
+        {
+            System.DateTime now = System.DateTime.Now;
+            _checkedKey = EDXDays.Key(now.Year, now.Month, now.Day);
+            bool on = _IsInSeason(_checkedKey);
+            if (_known && on == inSeason) return;
+            bool changed = _known;
+            _known = true;
+            inSeason = on;
+            SetAll(inSeasonObjects, on);
+            SetAll(outsideSeasonObjects, !on);
+            if (changed || on) EDXEvents.Send(listeners, on ? seasonStartEvent : seasonEndEvent);
+        }
+
+        /// Whether a date (yyyymmdd) is in this season.
+        public bool _IsInSeason(int key)
+        {
+            return SeasonRules.InSeason(key, aroundEaster, fromMonth, fromDay, toMonth, toDay, daysBeforeEaster, daysAfterEaster);
+        }
+
+        private void SetAll(GameObject[] objects, bool active)
+        {
+            if (objects == null) return;
+            for (int i = 0; i < objects.Length; i++) if (objects[i] != null) objects[i].SetActive(active);
+        }
     }
 }

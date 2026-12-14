@@ -71,6 +71,10 @@ easter(2027)                                          # date(2027, 3, 28)
 
 The website's `site/static/days.js` is a line-by-line twin of the Python package. CI checks both against the same files: `spec/parse-vectors.tsv` (what each phrase means) and `spec/count-vectors.json` (facts, gaps and countdowns for hundreds of dates, written by the Python package).
 
+## In VRChat
+
+**EDX Days for VRChat** (VCC listing `https://days.etworks.xyz/vpm.json`, built from [`vrchat/`](vrchat)): a Days Board with a year ring and countdowns you choose, **EDX Seasonal** to switch objects on by date (Christmas decorations, Halloween pumpkins, Easter eggs), and `EDXDays` date maths for your own scripts (`using RBI.Days;`). Each player's own clock is used. Every push checks the C# against `spec/count-vectors.json`, Easter from 1583 to 3000 and .NET's calendar. See [the wiki](https://github.com/Edx-X11/Calc-Days/wiki/VRChat).
+
 ## Licence
 
 MIT. Made by [Maddie/Matta (E_DX)](https://maddie.etworks.xyz/).
