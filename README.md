@@ -75,6 +75,10 @@ The website's `site/static/days.js` is a line-by-line twin of the Python package
 
 **EDX Days for VRChat** (VCC listing `https://days.etworks.xyz/vpm.json`, built from [`vrchat/`](vrchat)): a Days Board with a year ring and countdowns you choose, **EDX Seasonal** to switch objects on by date (Christmas decorations, Halloween pumpkins, Easter eggs), and `EDXDays` date maths for your own scripts (`using RBI.Days;`). Each player's own clock is used. Every push checks the C# against `spec/count-vectors.json`, Easter from 1583 to 3000 and .NET's calendar. See [the wiki](https://github.com/Edx-X11/Calc-Days/wiki/VRChat).
 
+## Releases
+
+Releases happen on their own when a new version reaches `main`. Bumping the version in `pyproject.toml` (with its `CHANGELOG.md` entry) publishes the wheel and source package. Bumping a VRChat package's version publishes its VCC zip and .unitypackage. Both appear on the [Releases page](https://github.com/Edx-X11/Calc-Days/releases).
+
 ## Licence
 
 MIT. Made by [Maddie/Matta (E_DX)](https://maddie.etworks.xyz/).
