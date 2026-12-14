@@ -1,0 +1,30 @@
+# Snap: wraps the app built for the .deb (the workflow copies it next to this folder as edx-days.deb).
+name: edx-days
+base: core22
+version: '0.0.0'
+summary: Type a date the way you'd say it and count the days around it.
+description: |
+  Type a date the way you'd say it and count the days around it.
+  Made by Maddie/Matta (E_DX). https://etworks.xyz/
+grade: stable
+confinement: strict
+license: MIT
+
+apps:
+  edx-days:
+    command: usr/bin/edx-days
+    extensions: [gnome]
+    desktop: usr/share/applications/xyz.etworks.days.desktop
+    plugs: [network]
+
+parts:
+  edx-days:
+    plugin: dump
+    source: edx-days.deb
+    source-type: deb
+    stage-packages:
+      - libwebkit2gtk-4.1-0
+    override-build: |
+      craftctl default
+      mkdir -p $CRAFT_PART_INSTALL/usr/share/applications
+      sed 's|^Icon=.*|Icon=${SNAP}/meta/gui/edx-days.png|' $CRAFT_PROJECT_DIR/xyz.etworks.days.desktop > $CRAFT_PART_INSTALL/usr/share/applications/xyz.etworks.days.desktop

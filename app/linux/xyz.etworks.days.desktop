@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=EDX Days
+Comment=Type a date the way you'd say it and count the days around it.
+Exec=edx-days
+Icon=xyz.etworks.days
+Categories=Utility;
+Terminal=false

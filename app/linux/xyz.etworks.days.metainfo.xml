@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>xyz.etworks.days</id>
+  <name>EDX Days</name>
+  <summary>Type a date the way you'd say it and count the days around it.</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <developer id="xyz.etworks"><name>Maddie/Matta (E_DX)</name></developer>
+  <url type="homepage">https://etworks.xyz/</url>
+  <launchable type="desktop-id">xyz.etworks.days.desktop</launchable>
+  <content_rating type="oars-1.1"/>
+  <description><p>Type a date the way you'd say it and count the days around it.</p></description>
+</component>
