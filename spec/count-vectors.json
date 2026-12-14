@@ -1,0 +1,4834 @@
+{
+ "facts": [
+  {
+   "date": "0001-01-01",
+   "weekday": "Monday",
+   "day_of_year": 1,
+   "days_before": 0,
+   "days_after": 364,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 1,
+   "iso_week_year": 1,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 0.3
+  },
+  {
+   "date": "1600-02-29",
+   "weekday": "Tuesday",
+   "day_of_year": 60,
+   "days_before": 59,
+   "days_after": 306,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 9,
+   "iso_week_year": 1600,
+   "quarter": 1,
+   "days_in_month": 29,
+   "percent_of_year": 16.4
+  },
+  {
+   "date": "1900-02-28",
+   "weekday": "Wednesday",
+   "day_of_year": 59,
+   "days_before": 58,
+   "days_after": 306,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 9,
+   "iso_week_year": 1900,
+   "quarter": 1,
+   "days_in_month": 28,
+   "percent_of_year": 16.2
+  },
+  {
+   "date": "2000-02-29",
+   "weekday": "Tuesday",
+   "day_of_year": 60,
+   "days_before": 59,
+   "days_after": 306,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 9,
+   "iso_week_year": 2000,
+   "quarter": 1,
+   "days_in_month": 29,
+   "percent_of_year": 16.4
+  },
+  {
+   "date": "2020-05-05",
+   "weekday": "Tuesday",
+   "day_of_year": 126,
+   "days_before": 125,
+   "days_after": 240,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 19,
+   "iso_week_year": 2020,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 34.4
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Monday",
+   "day_of_year": 348,
+   "days_before": 347,
+   "days_after": 17,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 51,
+   "iso_week_year": 2026,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 95.3
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Monday",
+   "day_of_year": 362,
+   "days_before": 361,
+   "days_after": 3,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 53,
+   "iso_week_year": 2026,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 99.2
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Friday",
+   "day_of_year": 1,
+   "days_before": 0,
+   "days_after": 364,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 53,
+   "iso_week_year": 2026,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 0.3
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Sunday",
+   "day_of_year": 3,
+   "days_before": 2,
+   "days_after": 362,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 53,
+   "iso_week_year": 2026,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 0.8
+  },
+  {
+   "date": "2028-12-31",
+   "weekday": "Sunday",
+   "day_of_year": 366,
+   "days_before": 365,
+   "days_after": 0,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 52,
+   "iso_week_year": 2028,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 100.0
+  },
+  {
+   "date": "9999-12-31",
+   "weekday": "Friday",
+   "day_of_year": 365,
+   "days_before": 364,
+   "days_after": 0,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 52,
+   "iso_week_year": 9999,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 100.0
+  },
+  {
+   "date": "2007-09-30",
+   "weekday": "Sunday",
+   "day_of_year": 273,
+   "days_before": 272,
+   "days_after": 92,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 39,
+   "iso_week_year": 2007,
+   "quarter": 3,
+   "days_in_month": 30,
+   "percent_of_year": 74.8
+  },
+  {
+   "date": "2076-03-26",
+   "weekday": "Thursday",
+   "day_of_year": 86,
+   "days_before": 85,
+   "days_after": 280,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 13,
+   "iso_week_year": 2076,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 23.5
+  },
+  {
+   "date": "2002-06-06",
+   "weekday": "Thursday",
+   "day_of_year": 157,
+   "days_before": 156,
+   "days_after": 208,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 23,
+   "iso_week_year": 2002,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 43.0
+  },
+  {
+   "date": "2032-03-23",
+   "weekday": "Tuesday",
+   "day_of_year": 83,
+   "days_before": 82,
+   "days_after": 283,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 13,
+   "iso_week_year": 2032,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 22.7
+  },
+  {
+   "date": "2050-08-27",
+   "weekday": "Saturday",
+   "day_of_year": 239,
+   "days_before": 238,
+   "days_after": 126,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 34,
+   "iso_week_year": 2050,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 65.5
+  },
+  {
+   "date": "1974-05-18",
+   "weekday": "Saturday",
+   "day_of_year": 138,
+   "days_before": 137,
+   "days_after": 227,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 20,
+   "iso_week_year": 1974,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 37.8
+  },
+  {
+   "date": "2037-04-20",
+   "weekday": "Monday",
+   "day_of_year": 110,
+   "days_before": 109,
+   "days_after": 255,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 17,
+   "iso_week_year": 2037,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 30.1
+  },
+  {
+   "date": "2012-05-19",
+   "weekday": "Saturday",
+   "day_of_year": 140,
+   "days_before": 139,
+   "days_after": 226,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 20,
+   "iso_week_year": 2012,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 38.3
+  },
+  {
+   "date": "2076-12-31",
+   "weekday": "Thursday",
+   "day_of_year": 366,
+   "days_before": 365,
+   "days_after": 0,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 53,
+   "iso_week_year": 2076,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 100.0
+  },
+  {
+   "date": "2041-03-21",
+   "weekday": "Thursday",
+   "day_of_year": 80,
+   "days_before": 79,
+   "days_after": 285,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 12,
+   "iso_week_year": 2041,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 21.9
+  },
+  {
+   "date": "2044-01-14",
+   "weekday": "Thursday",
+   "day_of_year": 14,
+   "days_before": 13,
+   "days_after": 352,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 2,
+   "iso_week_year": 2044,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 3.8
+  },
+  {
+   "date": "2020-03-02",
+   "weekday": "Monday",
+   "day_of_year": 62,
+   "days_before": 61,
+   "days_after": 304,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 10,
+   "iso_week_year": 2020,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 16.9
+  },
+  {
+   "date": "2038-05-12",
+   "weekday": "Wednesday",
+   "day_of_year": 132,
+   "days_before": 131,
+   "days_after": 233,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 19,
+   "iso_week_year": 2038,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 36.2
+  },
+  {
+   "date": "2055-12-30",
+   "weekday": "Thursday",
+   "day_of_year": 364,
+   "days_before": 363,
+   "days_after": 1,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 52,
+   "iso_week_year": 2055,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 99.7
+  },
+  {
+   "date": "1997-06-25",
+   "weekday": "Wednesday",
+   "day_of_year": 176,
+   "days_before": 175,
+   "days_after": 189,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 26,
+   "iso_week_year": 1997,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 48.2
+  },
+  {
+   "date": "2072-09-23",
+   "weekday": "Friday",
+   "day_of_year": 267,
+   "days_before": 266,
+   "days_after": 99,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 38,
+   "iso_week_year": 2072,
+   "quarter": 3,
+   "days_in_month": 30,
+   "percent_of_year": 73.0
+  },
+  {
+   "date": "1977-04-02",
+   "weekday": "Saturday",
+   "day_of_year": 92,
+   "days_before": 91,
+   "days_after": 273,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 13,
+   "iso_week_year": 1977,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 25.2
+  },
+  {
+   "date": "2035-11-29",
+   "weekday": "Thursday",
+   "day_of_year": 333,
+   "days_before": 332,
+   "days_after": 32,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 48,
+   "iso_week_year": 2035,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 91.2
+  },
+  {
+   "date": "1993-06-28",
+   "weekday": "Monday",
+   "day_of_year": 179,
+   "days_before": 178,
+   "days_after": 186,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 26,
+   "iso_week_year": 1993,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 49.0
+  },
+  {
+   "date": "1975-07-01",
+   "weekday": "Tuesday",
+   "day_of_year": 182,
+   "days_before": 181,
+   "days_after": 183,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 27,
+   "iso_week_year": 1975,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 49.9
+  },
+  {
+   "date": "1996-06-04",
+   "weekday": "Tuesday",
+   "day_of_year": 156,
+   "days_before": 155,
+   "days_after": 210,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 23,
+   "iso_week_year": 1996,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 42.6
+  },
+  {
+   "date": "1982-03-05",
+   "weekday": "Friday",
+   "day_of_year": 64,
+   "days_before": 63,
+   "days_after": 301,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 9,
+   "iso_week_year": 1982,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 17.5
+  },
+  {
+   "date": "1984-11-10",
+   "weekday": "Saturday",
+   "day_of_year": 315,
+   "days_before": 314,
+   "days_after": 51,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 45,
+   "iso_week_year": 1984,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 86.1
+  },
+  {
+   "date": "2076-10-06",
+   "weekday": "Tuesday",
+   "day_of_year": 280,
+   "days_before": 279,
+   "days_after": 86,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 41,
+   "iso_week_year": 2076,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 76.5
+  },
+  {
+   "date": "2046-04-27",
+   "weekday": "Friday",
+   "day_of_year": 117,
+   "days_before": 116,
+   "days_after": 248,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 17,
+   "iso_week_year": 2046,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 32.1
+  },
+  {
+   "date": "2052-05-17",
+   "weekday": "Friday",
+   "day_of_year": 138,
+   "days_before": 137,
+   "days_after": 228,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 20,
+   "iso_week_year": 2052,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 37.7
+  },
+  {
+   "date": "2052-03-16",
+   "weekday": "Saturday",
+   "day_of_year": 76,
+   "days_before": 75,
+   "days_after": 290,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 11,
+   "iso_week_year": 2052,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 20.8
+  },
+  {
+   "date": "1992-06-30",
+   "weekday": "Tuesday",
+   "day_of_year": 182,
+   "days_before": 181,
+   "days_after": 184,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 27,
+   "iso_week_year": 1992,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 49.7
+  },
+  {
+   "date": "2057-02-04",
+   "weekday": "Sunday",
+   "day_of_year": 35,
+   "days_before": 34,
+   "days_after": 330,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 5,
+   "iso_week_year": 2057,
+   "quarter": 1,
+   "days_in_month": 28,
+   "percent_of_year": 9.6
+  },
+  {
+   "date": "1972-06-30",
+   "weekday": "Friday",
+   "day_of_year": 182,
+   "days_before": 181,
+   "days_after": 184,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 26,
+   "iso_week_year": 1972,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 49.7
+  },
+  {
+   "date": "2014-07-01",
+   "weekday": "Tuesday",
+   "day_of_year": 182,
+   "days_before": 181,
+   "days_after": 183,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 27,
+   "iso_week_year": 2014,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 49.9
+  },
+  {
+   "date": "1990-04-01",
+   "weekday": "Sunday",
+   "day_of_year": 91,
+   "days_before": 90,
+   "days_after": 274,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 13,
+   "iso_week_year": 1990,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 24.9
+  },
+  {
+   "date": "1981-11-29",
+   "weekday": "Sunday",
+   "day_of_year": 333,
+   "days_before": 332,
+   "days_after": 32,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 48,
+   "iso_week_year": 1981,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 91.2
+  },
+  {
+   "date": "2005-08-21",
+   "weekday": "Sunday",
+   "day_of_year": 233,
+   "days_before": 232,
+   "days_after": 132,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 33,
+   "iso_week_year": 2005,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 63.8
+  },
+  {
+   "date": "2059-01-25",
+   "weekday": "Saturday",
+   "day_of_year": 25,
+   "days_before": 24,
+   "days_after": 340,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 4,
+   "iso_week_year": 2059,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 6.8
+  },
+  {
+   "date": "2005-01-26",
+   "weekday": "Wednesday",
+   "day_of_year": 26,
+   "days_before": 25,
+   "days_after": 339,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 4,
+   "iso_week_year": 2005,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 7.1
+  },
+  {
+   "date": "2078-02-04",
+   "weekday": "Friday",
+   "day_of_year": 35,
+   "days_before": 34,
+   "days_after": 330,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 5,
+   "iso_week_year": 2078,
+   "quarter": 1,
+   "days_in_month": 28,
+   "percent_of_year": 9.6
+  },
+  {
+   "date": "2045-01-17",
+   "weekday": "Tuesday",
+   "day_of_year": 17,
+   "days_before": 16,
+   "days_after": 348,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 3,
+   "iso_week_year": 2045,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 4.7
+  },
+  {
+   "date": "2040-06-15",
+   "weekday": "Friday",
+   "day_of_year": 167,
+   "days_before": 166,
+   "days_after": 199,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 24,
+   "iso_week_year": 2040,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 45.6
+  },
+  {
+   "date": "2075-08-04",
+   "weekday": "Sunday",
+   "day_of_year": 216,
+   "days_before": 215,
+   "days_after": 149,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 31,
+   "iso_week_year": 2075,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 59.2
+  },
+  {
+   "date": "2042-08-27",
+   "weekday": "Wednesday",
+   "day_of_year": 239,
+   "days_before": 238,
+   "days_after": 126,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 35,
+   "iso_week_year": 2042,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 65.5
+  },
+  {
+   "date": "2002-09-23",
+   "weekday": "Monday",
+   "day_of_year": 266,
+   "days_before": 265,
+   "days_after": 99,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 39,
+   "iso_week_year": 2002,
+   "quarter": 3,
+   "days_in_month": 30,
+   "percent_of_year": 72.9
+  },
+  {
+   "date": "2074-01-30",
+   "weekday": "Tuesday",
+   "day_of_year": 30,
+   "days_before": 29,
+   "days_after": 335,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 5,
+   "iso_week_year": 2074,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 8.2
+  },
+  {
+   "date": "2028-12-14",
+   "weekday": "Thursday",
+   "day_of_year": 349,
+   "days_before": 348,
+   "days_after": 17,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 50,
+   "iso_week_year": 2028,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 95.4
+  },
+  {
+   "date": "2031-01-15",
+   "weekday": "Wednesday",
+   "day_of_year": 15,
+   "days_before": 14,
+   "days_after": 350,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 3,
+   "iso_week_year": 2031,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 4.1
+  },
+  {
+   "date": "2022-07-19",
+   "weekday": "Tuesday",
+   "day_of_year": 200,
+   "days_before": 199,
+   "days_after": 165,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 29,
+   "iso_week_year": 2022,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 54.8
+  },
+  {
+   "date": "2026-10-03",
+   "weekday": "Saturday",
+   "day_of_year": 276,
+   "days_before": 275,
+   "days_after": 89,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 40,
+   "iso_week_year": 2026,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 75.6
+  },
+  {
+   "date": "1999-09-17",
+   "weekday": "Friday",
+   "day_of_year": 260,
+   "days_before": 259,
+   "days_after": 105,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 37,
+   "iso_week_year": 1999,
+   "quarter": 3,
+   "days_in_month": 30,
+   "percent_of_year": 71.2
+  },
+  {
+   "date": "2021-02-07",
+   "weekday": "Sunday",
+   "day_of_year": 38,
+   "days_before": 37,
+   "days_after": 327,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 5,
+   "iso_week_year": 2021,
+   "quarter": 1,
+   "days_in_month": 28,
+   "percent_of_year": 10.4
+  },
+  {
+   "date": "1971-11-18",
+   "weekday": "Thursday",
+   "day_of_year": 322,
+   "days_before": 321,
+   "days_after": 43,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 46,
+   "iso_week_year": 1971,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 88.2
+  },
+  {
+   "date": "2000-02-27",
+   "weekday": "Sunday",
+   "day_of_year": 58,
+   "days_before": 57,
+   "days_after": 308,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 8,
+   "iso_week_year": 2000,
+   "quarter": 1,
+   "days_in_month": 29,
+   "percent_of_year": 15.8
+  },
+  {
+   "date": "2078-11-10",
+   "weekday": "Thursday",
+   "day_of_year": 314,
+   "days_before": 313,
+   "days_after": 51,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 45,
+   "iso_week_year": 2078,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 86.0
+  },
+  {
+   "date": "1997-04-11",
+   "weekday": "Friday",
+   "day_of_year": 101,
+   "days_before": 100,
+   "days_after": 264,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 15,
+   "iso_week_year": 1997,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 27.7
+  },
+  {
+   "date": "1982-05-03",
+   "weekday": "Monday",
+   "day_of_year": 123,
+   "days_before": 122,
+   "days_after": 242,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 18,
+   "iso_week_year": 1982,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 33.7
+  },
+  {
+   "date": "2079-06-28",
+   "weekday": "Wednesday",
+   "day_of_year": 179,
+   "days_before": 178,
+   "days_after": 186,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 26,
+   "iso_week_year": 2079,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 49.0
+  },
+  {
+   "date": "2076-04-18",
+   "weekday": "Saturday",
+   "day_of_year": 109,
+   "days_before": 108,
+   "days_after": 257,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 16,
+   "iso_week_year": 2076,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 29.8
+  },
+  {
+   "date": "2038-02-04",
+   "weekday": "Thursday",
+   "day_of_year": 35,
+   "days_before": 34,
+   "days_after": 330,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 5,
+   "iso_week_year": 2038,
+   "quarter": 1,
+   "days_in_month": 28,
+   "percent_of_year": 9.6
+  },
+  {
+   "date": "2002-05-23",
+   "weekday": "Thursday",
+   "day_of_year": 143,
+   "days_before": 142,
+   "days_after": 222,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 21,
+   "iso_week_year": 2002,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 39.2
+  },
+  {
+   "date": "2063-08-23",
+   "weekday": "Thursday",
+   "day_of_year": 235,
+   "days_before": 234,
+   "days_after": 130,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 34,
+   "iso_week_year": 2063,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 64.4
+  },
+  {
+   "date": "2048-08-17",
+   "weekday": "Monday",
+   "day_of_year": 230,
+   "days_before": 229,
+   "days_after": 136,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 34,
+   "iso_week_year": 2048,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 62.8
+  },
+  {
+   "date": "2003-11-02",
+   "weekday": "Sunday",
+   "day_of_year": 306,
+   "days_before": 305,
+   "days_after": 59,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 44,
+   "iso_week_year": 2003,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 83.8
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "Friday",
+   "day_of_year": 331,
+   "days_before": 330,
+   "days_after": 34,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 48,
+   "iso_week_year": 2026,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 90.7
+  },
+  {
+   "date": "2079-07-02",
+   "weekday": "Sunday",
+   "day_of_year": 183,
+   "days_before": 182,
+   "days_after": 182,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 26,
+   "iso_week_year": 2079,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 50.1
+  },
+  {
+   "date": "2064-11-06",
+   "weekday": "Thursday",
+   "day_of_year": 311,
+   "days_before": 310,
+   "days_after": 55,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 45,
+   "iso_week_year": 2064,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 85.0
+  },
+  {
+   "date": "2059-06-29",
+   "weekday": "Sunday",
+   "day_of_year": 180,
+   "days_before": 179,
+   "days_after": 185,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 26,
+   "iso_week_year": 2059,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 49.3
+  },
+  {
+   "date": "2033-12-26",
+   "weekday": "Monday",
+   "day_of_year": 360,
+   "days_before": 359,
+   "days_after": 5,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 52,
+   "iso_week_year": 2033,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 98.6
+  },
+  {
+   "date": "1981-02-22",
+   "weekday": "Sunday",
+   "day_of_year": 53,
+   "days_before": 52,
+   "days_after": 312,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 8,
+   "iso_week_year": 1981,
+   "quarter": 1,
+   "days_in_month": 28,
+   "percent_of_year": 14.5
+  },
+  {
+   "date": "2048-03-24",
+   "weekday": "Tuesday",
+   "day_of_year": 84,
+   "days_before": 83,
+   "days_after": 282,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 13,
+   "iso_week_year": 2048,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 23.0
+  },
+  {
+   "date": "2019-03-10",
+   "weekday": "Sunday",
+   "day_of_year": 69,
+   "days_before": 68,
+   "days_after": 296,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 10,
+   "iso_week_year": 2019,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 18.9
+  },
+  {
+   "date": "2077-11-07",
+   "weekday": "Sunday",
+   "day_of_year": 311,
+   "days_before": 310,
+   "days_after": 54,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 44,
+   "iso_week_year": 2077,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 85.2
+  },
+  {
+   "date": "2051-10-16",
+   "weekday": "Monday",
+   "day_of_year": 289,
+   "days_before": 288,
+   "days_after": 76,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 42,
+   "iso_week_year": 2051,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 79.2
+  },
+  {
+   "date": "2048-03-31",
+   "weekday": "Tuesday",
+   "day_of_year": 91,
+   "days_before": 90,
+   "days_after": 275,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 14,
+   "iso_week_year": 2048,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 24.9
+  },
+  {
+   "date": "2035-02-20",
+   "weekday": "Tuesday",
+   "day_of_year": 51,
+   "days_before": 50,
+   "days_after": 314,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 8,
+   "iso_week_year": 2035,
+   "quarter": 1,
+   "days_in_month": 28,
+   "percent_of_year": 14.0
+  },
+  {
+   "date": "2072-10-18",
+   "weekday": "Tuesday",
+   "day_of_year": 292,
+   "days_before": 291,
+   "days_after": 74,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 42,
+   "iso_week_year": 2072,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 79.8
+  },
+  {
+   "date": "2008-09-06",
+   "weekday": "Saturday",
+   "day_of_year": 250,
+   "days_before": 249,
+   "days_after": 116,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 36,
+   "iso_week_year": 2008,
+   "quarter": 3,
+   "days_in_month": 30,
+   "percent_of_year": 68.3
+  },
+  {
+   "date": "1996-10-19",
+   "weekday": "Saturday",
+   "day_of_year": 293,
+   "days_before": 292,
+   "days_after": 73,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 42,
+   "iso_week_year": 1996,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 80.1
+  },
+  {
+   "date": "2019-02-11",
+   "weekday": "Monday",
+   "day_of_year": 42,
+   "days_before": 41,
+   "days_after": 323,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 7,
+   "iso_week_year": 2019,
+   "quarter": 1,
+   "days_in_month": 28,
+   "percent_of_year": 11.5
+  },
+  {
+   "date": "1992-03-15",
+   "weekday": "Sunday",
+   "day_of_year": 75,
+   "days_before": 74,
+   "days_after": 291,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 11,
+   "iso_week_year": 1992,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 20.5
+  },
+  {
+   "date": "2015-03-15",
+   "weekday": "Sunday",
+   "day_of_year": 74,
+   "days_before": 73,
+   "days_after": 291,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 11,
+   "iso_week_year": 2015,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 20.3
+  },
+  {
+   "date": "2003-06-20",
+   "weekday": "Friday",
+   "day_of_year": 171,
+   "days_before": 170,
+   "days_after": 194,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 25,
+   "iso_week_year": 2003,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 46.8
+  },
+  {
+   "date": "1970-05-13",
+   "weekday": "Wednesday",
+   "day_of_year": 133,
+   "days_before": 132,
+   "days_after": 232,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 20,
+   "iso_week_year": 1970,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 36.4
+  },
+  {
+   "date": "1987-03-19",
+   "weekday": "Thursday",
+   "day_of_year": 78,
+   "days_before": 77,
+   "days_after": 287,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 12,
+   "iso_week_year": 1987,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 21.4
+  },
+  {
+   "date": "2023-07-12",
+   "weekday": "Wednesday",
+   "day_of_year": 193,
+   "days_before": 192,
+   "days_after": 172,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 28,
+   "iso_week_year": 2023,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 52.9
+  },
+  {
+   "date": "2041-08-21",
+   "weekday": "Wednesday",
+   "day_of_year": 233,
+   "days_before": 232,
+   "days_after": 132,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 34,
+   "iso_week_year": 2041,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 63.8
+  },
+  {
+   "date": "2071-12-09",
+   "weekday": "Wednesday",
+   "day_of_year": 343,
+   "days_before": 342,
+   "days_after": 22,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 50,
+   "iso_week_year": 2071,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 94.0
+  },
+  {
+   "date": "1975-11-21",
+   "weekday": "Friday",
+   "day_of_year": 325,
+   "days_before": 324,
+   "days_after": 40,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 47,
+   "iso_week_year": 1975,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 89.0
+  },
+  {
+   "date": "2025-11-04",
+   "weekday": "Tuesday",
+   "day_of_year": 308,
+   "days_before": 307,
+   "days_after": 57,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 45,
+   "iso_week_year": 2025,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 84.4
+  },
+  {
+   "date": "2012-11-05",
+   "weekday": "Monday",
+   "day_of_year": 310,
+   "days_before": 309,
+   "days_after": 56,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 45,
+   "iso_week_year": 2012,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 84.7
+  },
+  {
+   "date": "2026-10-27",
+   "weekday": "Tuesday",
+   "day_of_year": 300,
+   "days_before": 299,
+   "days_after": 65,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 44,
+   "iso_week_year": 2026,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 82.2
+  },
+  {
+   "date": "2002-08-28",
+   "weekday": "Wednesday",
+   "day_of_year": 240,
+   "days_before": 239,
+   "days_after": 125,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 35,
+   "iso_week_year": 2002,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 65.8
+  },
+  {
+   "date": "1983-07-17",
+   "weekday": "Sunday",
+   "day_of_year": 198,
+   "days_before": 197,
+   "days_after": 167,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 28,
+   "iso_week_year": 1983,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 54.2
+  },
+  {
+   "date": "2021-09-13",
+   "weekday": "Monday",
+   "day_of_year": 256,
+   "days_before": 255,
+   "days_after": 109,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 37,
+   "iso_week_year": 2021,
+   "quarter": 3,
+   "days_in_month": 30,
+   "percent_of_year": 70.1
+  },
+  {
+   "date": "2014-07-28",
+   "weekday": "Monday",
+   "day_of_year": 209,
+   "days_before": 208,
+   "days_after": 156,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 31,
+   "iso_week_year": 2014,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 57.3
+  },
+  {
+   "date": "2017-04-11",
+   "weekday": "Tuesday",
+   "day_of_year": 101,
+   "days_before": 100,
+   "days_after": 264,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 15,
+   "iso_week_year": 2017,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 27.7
+  },
+  {
+   "date": "1996-06-12",
+   "weekday": "Wednesday",
+   "day_of_year": 164,
+   "days_before": 163,
+   "days_after": 202,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 24,
+   "iso_week_year": 1996,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 44.8
+  },
+  {
+   "date": "2056-01-16",
+   "weekday": "Sunday",
+   "day_of_year": 16,
+   "days_before": 15,
+   "days_after": 350,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 2,
+   "iso_week_year": 2056,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 4.4
+  },
+  {
+   "date": "1972-07-24",
+   "weekday": "Monday",
+   "day_of_year": 206,
+   "days_before": 205,
+   "days_after": 160,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 30,
+   "iso_week_year": 1972,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 56.3
+  },
+  {
+   "date": "2039-02-08",
+   "weekday": "Tuesday",
+   "day_of_year": 39,
+   "days_before": 38,
+   "days_after": 326,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 6,
+   "iso_week_year": 2039,
+   "quarter": 1,
+   "days_in_month": 28,
+   "percent_of_year": 10.7
+  },
+  {
+   "date": "2037-07-01",
+   "weekday": "Wednesday",
+   "day_of_year": 182,
+   "days_before": 181,
+   "days_after": 183,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 27,
+   "iso_week_year": 2037,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 49.9
+  },
+  {
+   "date": "2018-05-28",
+   "weekday": "Monday",
+   "day_of_year": 148,
+   "days_before": 147,
+   "days_after": 217,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 22,
+   "iso_week_year": 2018,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 40.5
+  },
+  {
+   "date": "2026-04-03",
+   "weekday": "Friday",
+   "day_of_year": 93,
+   "days_before": 92,
+   "days_after": 272,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 14,
+   "iso_week_year": 2026,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 25.5
+  },
+  {
+   "date": "2043-12-30",
+   "weekday": "Wednesday",
+   "day_of_year": 364,
+   "days_before": 363,
+   "days_after": 1,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 53,
+   "iso_week_year": 2043,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 99.7
+  },
+  {
+   "date": "1994-11-27",
+   "weekday": "Sunday",
+   "day_of_year": 331,
+   "days_before": 330,
+   "days_after": 34,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 47,
+   "iso_week_year": 1994,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 90.7
+  },
+  {
+   "date": "2049-06-25",
+   "weekday": "Friday",
+   "day_of_year": 176,
+   "days_before": 175,
+   "days_after": 189,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 25,
+   "iso_week_year": 2049,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 48.2
+  },
+  {
+   "date": "2033-08-03",
+   "weekday": "Wednesday",
+   "day_of_year": 215,
+   "days_before": 214,
+   "days_after": 150,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 31,
+   "iso_week_year": 2033,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 58.9
+  },
+  {
+   "date": "2013-03-03",
+   "weekday": "Sunday",
+   "day_of_year": 62,
+   "days_before": 61,
+   "days_after": 303,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 9,
+   "iso_week_year": 2013,
+   "quarter": 1,
+   "days_in_month": 31,
+   "percent_of_year": 17.0
+  },
+  {
+   "date": "2015-07-29",
+   "weekday": "Wednesday",
+   "day_of_year": 210,
+   "days_before": 209,
+   "days_after": 155,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 31,
+   "iso_week_year": 2015,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 57.5
+  },
+  {
+   "date": "2050-11-02",
+   "weekday": "Wednesday",
+   "day_of_year": 306,
+   "days_before": 305,
+   "days_after": 59,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 44,
+   "iso_week_year": 2050,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 83.8
+  },
+  {
+   "date": "2060-04-16",
+   "weekday": "Friday",
+   "day_of_year": 107,
+   "days_before": 106,
+   "days_after": 259,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 16,
+   "iso_week_year": 2060,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 29.2
+  },
+  {
+   "date": "2024-05-10",
+   "weekday": "Friday",
+   "day_of_year": 131,
+   "days_before": 130,
+   "days_after": 235,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 19,
+   "iso_week_year": 2024,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 35.8
+  },
+  {
+   "date": "2010-06-30",
+   "weekday": "Wednesday",
+   "day_of_year": 181,
+   "days_before": 180,
+   "days_after": 184,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 26,
+   "iso_week_year": 2010,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 49.6
+  },
+  {
+   "date": "2060-11-19",
+   "weekday": "Friday",
+   "day_of_year": 324,
+   "days_before": 323,
+   "days_after": 42,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 47,
+   "iso_week_year": 2060,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 88.5
+  },
+  {
+   "date": "2072-02-11",
+   "weekday": "Thursday",
+   "day_of_year": 42,
+   "days_before": 41,
+   "days_after": 324,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 6,
+   "iso_week_year": 2072,
+   "quarter": 1,
+   "days_in_month": 29,
+   "percent_of_year": 11.5
+  },
+  {
+   "date": "2040-02-13",
+   "weekday": "Monday",
+   "day_of_year": 44,
+   "days_before": 43,
+   "days_after": 322,
+   "days_in_year": 366,
+   "leap_year": true,
+   "iso_week": 7,
+   "iso_week_year": 2040,
+   "quarter": 1,
+   "days_in_month": 29,
+   "percent_of_year": 12.0
+  },
+  {
+   "date": "2017-10-19",
+   "weekday": "Thursday",
+   "day_of_year": 292,
+   "days_before": 291,
+   "days_after": 73,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 42,
+   "iso_week_year": 2017,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 80.0
+  },
+  {
+   "date": "1971-07-09",
+   "weekday": "Friday",
+   "day_of_year": 190,
+   "days_before": 189,
+   "days_after": 175,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 27,
+   "iso_week_year": 1971,
+   "quarter": 3,
+   "days_in_month": 31,
+   "percent_of_year": 52.1
+  },
+  {
+   "date": "1975-06-19",
+   "weekday": "Thursday",
+   "day_of_year": 170,
+   "days_before": 169,
+   "days_after": 195,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 25,
+   "iso_week_year": 1975,
+   "quarter": 2,
+   "days_in_month": 30,
+   "percent_of_year": 46.6
+  },
+  {
+   "date": "1973-11-14",
+   "weekday": "Wednesday",
+   "day_of_year": 318,
+   "days_before": 317,
+   "days_after": 47,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 46,
+   "iso_week_year": 1973,
+   "quarter": 4,
+   "days_in_month": 30,
+   "percent_of_year": 87.1
+  },
+  {
+   "date": "1983-05-15",
+   "weekday": "Sunday",
+   "day_of_year": 135,
+   "days_before": 134,
+   "days_after": 230,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 19,
+   "iso_week_year": 1983,
+   "quarter": 2,
+   "days_in_month": 31,
+   "percent_of_year": 37.0
+  },
+  {
+   "date": "2050-12-29",
+   "weekday": "Thursday",
+   "day_of_year": 363,
+   "days_before": 362,
+   "days_after": 2,
+   "days_in_year": 365,
+   "leap_year": false,
+   "iso_week": 52,
+   "iso_week_year": 2050,
+   "quarter": 4,
+   "days_in_month": 31,
+   "percent_of_year": 99.5
+  }
+ ],
+ "between": [
+  {
+   "from": "2019-03-10",
+   "to": "2022-07-19",
+   "days": 1227,
+   "weeks": 175,
+   "and_days": 2,
+   "weekdays": 876
+  },
+  {
+   "from": "2024-05-10",
+   "to": "2041-08-21",
+   "days": 6312,
+   "weeks": 901,
+   "and_days": 5,
+   "weekdays": 4508
+  },
+  {
+   "from": "2037-07-01",
+   "to": "1975-06-19",
+   "days": -22658,
+   "weeks": 3236,
+   "and_days": 6,
+   "weekdays": -16184
+  },
+  {
+   "from": "2015-07-29",
+   "to": "1992-03-15",
+   "days": -8536,
+   "weeks": 1219,
+   "and_days": 3,
+   "weekdays": -6097
+  },
+  {
+   "from": "2039-02-08",
+   "to": "2059-06-29",
+   "days": 7446,
+   "weeks": 1063,
+   "and_days": 5,
+   "weekdays": 5319
+  },
+  {
+   "from": "2040-02-13",
+   "to": "2072-02-11",
+   "days": 11686,
+   "weeks": 1669,
+   "and_days": 3,
+   "weekdays": 8348
+  },
+  {
+   "from": "1900-02-28",
+   "to": "1975-11-21",
+   "days": 27659,
+   "weeks": 3951,
+   "and_days": 2,
+   "weekdays": 19757
+  },
+  {
+   "from": "2041-03-21",
+   "to": "1992-03-15",
+   "days": -17903,
+   "weeks": 2557,
+   "and_days": 4,
+   "weekdays": -12788
+  },
+  {
+   "from": "2033-12-26",
+   "to": "2026-12-14",
+   "days": -2569,
+   "weeks": 367,
+   "and_days": 0,
+   "weekdays": -1835
+  },
+  {
+   "from": "2024-05-10",
+   "to": "2072-02-11",
+   "days": 17443,
+   "weeks": 2491,
+   "and_days": 6,
+   "weekdays": 12459
+  },
+  {
+   "from": "2026-10-03",
+   "to": "2048-03-24",
+   "days": 7843,
+   "weeks": 1120,
+   "and_days": 3,
+   "weekdays": 5601
+  },
+  {
+   "from": "1981-02-22",
+   "to": "2007-09-30",
+   "days": 9716,
+   "weeks": 1388,
+   "and_days": 0,
+   "weekdays": 6940
+  },
+  {
+   "from": "2072-09-23",
+   "to": "1996-06-12",
+   "days": -27862,
+   "weeks": 3980,
+   "and_days": 2,
+   "weekdays": -19902
+  },
+  {
+   "from": "1975-06-19",
+   "to": "1981-11-29",
+   "days": 2355,
+   "weeks": 336,
+   "and_days": 3,
+   "weekdays": 1682
+  },
+  {
+   "from": "2026-04-03",
+   "to": "2008-09-06",
+   "days": -6418,
+   "weeks": 916,
+   "and_days": 6,
+   "weekdays": -4584
+  },
+  {
+   "from": "2003-06-20",
+   "to": "2033-12-26",
+   "days": 11147,
+   "weeks": 1592,
+   "and_days": 3,
+   "weekdays": 7961
+  },
+  {
+   "from": "2071-12-09",
+   "to": "2021-02-07",
+   "days": -18567,
+   "weeks": 2652,
+   "and_days": 3,
+   "weekdays": -13262
+  },
+  {
+   "from": "2050-12-29",
+   "to": "1992-03-15",
+   "days": -21473,
+   "weeks": 3067,
+   "and_days": 4,
+   "weekdays": -15338
+  },
+  {
+   "from": "2003-06-20",
+   "to": "2032-03-23",
+   "days": 10504,
+   "weeks": 1500,
+   "and_days": 4,
+   "weekdays": 7502
+  },
+  {
+   "from": "2078-11-10",
+   "to": "2024-05-10",
+   "days": -19907,
+   "weeks": 2843,
+   "and_days": 6,
+   "weekdays": -14219
+  },
+  {
+   "from": "2048-08-17",
+   "to": "2019-03-10",
+   "days": -10753,
+   "weeks": 1536,
+   "and_days": 1,
+   "weekdays": -7680
+  },
+  {
+   "from": "2043-12-30",
+   "to": "2015-03-15",
+   "days": -10517,
+   "weeks": 1502,
+   "and_days": 3,
+   "weekdays": -7512
+  },
+  {
+   "from": "2041-03-21",
+   "to": "9999-12-31",
+   "days": 2906884,
+   "weeks": 415269,
+   "and_days": 1,
+   "weekdays": 2076346
+  },
+  {
+   "from": "1987-03-19",
+   "to": "2038-05-12",
+   "days": 18682,
+   "weeks": 2668,
+   "and_days": 6,
+   "weekdays": 13344
+  },
+  {
+   "from": "1971-07-09",
+   "to": "1999-09-17",
+   "days": 10297,
+   "weeks": 1471,
+   "and_days": 0,
+   "weekdays": 7355
+  },
+  {
+   "from": "2014-07-01",
+   "to": "2002-06-06",
+   "days": -4408,
+   "weeks": 629,
+   "and_days": 5,
+   "weekdays": -3148
+  },
+  {
+   "from": "2005-01-26",
+   "to": "2028-12-14",
+   "days": 8723,
+   "weeks": 1246,
+   "and_days": 1,
+   "weekdays": 6231
+  },
+  {
+   "from": "2017-04-11",
+   "to": "2064-11-06",
+   "days": 17376,
+   "weeks": 2482,
+   "and_days": 2,
+   "weekdays": 12412
+  },
+  {
+   "from": "2048-08-17",
+   "to": "2059-01-25",
+   "days": 3813,
+   "weeks": 544,
+   "and_days": 5,
+   "weekdays": 2725
+  },
+  {
+   "from": "1973-11-14",
+   "to": "9999-12-31",
+   "days": 2931483,
+   "weeks": 418783,
+   "and_days": 2,
+   "weekdays": 2093917
+  },
+  {
+   "from": "2041-03-21",
+   "to": "1996-06-12",
+   "days": -16353,
+   "weeks": 2336,
+   "and_days": 1,
+   "weekdays": -11681
+  },
+  {
+   "from": "1983-05-15",
+   "to": "2003-11-02",
+   "days": 7476,
+   "weeks": 1068,
+   "and_days": 0,
+   "weekdays": 5340
+  },
+  {
+   "from": "2072-10-18",
+   "to": "2007-09-30",
+   "days": -23760,
+   "weeks": 3394,
+   "and_days": 2,
+   "weekdays": -16971
+  },
+  {
+   "from": "2039-02-08",
+   "to": "1973-11-14",
+   "days": -23827,
+   "weeks": 3403,
+   "and_days": 6,
+   "weekdays": -17019
+  },
+  {
+   "from": "2052-05-17",
+   "to": "2072-09-23",
+   "days": 7434,
+   "weeks": 1062,
+   "and_days": 0,
+   "weekdays": 5310
+  },
+  {
+   "from": "2003-11-02",
+   "to": "2076-12-31",
+   "days": 26723,
+   "weeks": 3817,
+   "and_days": 4,
+   "weekdays": 19088
+  },
+  {
+   "from": "2055-12-30",
+   "to": "2044-01-14",
+   "days": -4368,
+   "weeks": 624,
+   "and_days": 0,
+   "weekdays": -3120
+  },
+  {
+   "from": "2076-04-18",
+   "to": "1981-02-22",
+   "days": -34754,
+   "weeks": 4964,
+   "and_days": 6,
+   "weekdays": -24825
+  },
+  {
+   "from": "2072-09-23",
+   "to": "2072-09-23",
+   "days": 0,
+   "weeks": 0,
+   "and_days": 0,
+   "weekdays": 0
+  },
+  {
+   "from": "1999-09-17",
+   "to": "2072-09-23",
+   "days": 26670,
+   "weeks": 3810,
+   "and_days": 0,
+   "weekdays": 19050
+  },
+  {
+   "from": "2038-02-04",
+   "to": "1992-03-15",
+   "days": -16762,
+   "weeks": 2394,
+   "and_days": 4,
+   "weekdays": -11973
+  },
+  {
+   "from": "2022-07-19",
+   "to": "2076-10-06",
+   "days": 19803,
+   "weeks": 2829,
+   "and_days": 0,
+   "weekdays": 14145
+  },
+  {
+   "from": "2035-11-29",
+   "to": "2055-12-30",
+   "days": 7336,
+   "weeks": 1048,
+   "and_days": 0,
+   "weekdays": 5240
+  },
+  {
+   "from": "2037-04-20",
+   "to": "2077-11-07",
+   "days": 14811,
+   "weeks": 2115,
+   "and_days": 6,
+   "weekdays": 10580
+  },
+  {
+   "from": "2033-08-03",
+   "to": "2027-01-03",
+   "days": -2404,
+   "weeks": 343,
+   "and_days": 3,
+   "weekdays": -1717
+  },
+  {
+   "from": "2017-10-19",
+   "to": "1983-07-17",
+   "days": -12513,
+   "weeks": 1787,
+   "and_days": 4,
+   "weekdays": -8938
+  },
+  {
+   "from": "2002-06-06",
+   "to": "2076-03-26",
+   "days": 26957,
+   "weeks": 3851,
+   "and_days": 0,
+   "weekdays": 19255
+  },
+  {
+   "from": "2040-02-13",
+   "to": "2037-04-20",
+   "days": -1029,
+   "weeks": 147,
+   "and_days": 0,
+   "weekdays": -735
+  },
+  {
+   "from": "1992-06-30",
+   "to": "2023-07-12",
+   "days": 11334,
+   "weeks": 1619,
+   "and_days": 1,
+   "weekdays": 8096
+  },
+  {
+   "from": "2005-08-21",
+   "to": "2026-12-14",
+   "days": 7785,
+   "weeks": 1112,
+   "and_days": 1,
+   "weekdays": 5560
+  },
+  {
+   "from": "2033-12-26",
+   "to": "2002-05-23",
+   "days": -11540,
+   "weeks": 1648,
+   "and_days": 4,
+   "weekdays": -8242
+  },
+  {
+   "from": "2015-03-15",
+   "to": "2049-06-25",
+   "days": 12521,
+   "weeks": 1788,
+   "and_days": 5,
+   "weekdays": 8944
+  },
+  {
+   "from": "2019-03-10",
+   "to": "1992-06-30",
+   "days": -9749,
+   "weeks": 1392,
+   "and_days": 5,
+   "weekdays": -6964
+  },
+  {
+   "from": "2076-04-18",
+   "to": "2032-03-23",
+   "days": -16097,
+   "weeks": 2299,
+   "and_days": 4,
+   "weekdays": -11499
+  },
+  {
+   "from": "2078-02-04",
+   "to": "2060-11-19",
+   "days": -6286,
+   "weeks": 898,
+   "and_days": 0,
+   "weekdays": -4490
+  },
+  {
+   "from": "1987-03-19",
+   "to": "2048-03-31",
+   "days": 22293,
+   "weeks": 3184,
+   "and_days": 5,
+   "weekdays": 15923
+  },
+  {
+   "from": "2042-08-27",
+   "to": "2002-05-23",
+   "days": -14706,
+   "weeks": 2100,
+   "and_days": 6,
+   "weekdays": -10504
+  },
+  {
+   "from": "1990-04-01",
+   "to": "2076-12-31",
+   "days": 31686,
+   "weeks": 4526,
+   "and_days": 4,
+   "weekdays": 22633
+  },
+  {
+   "from": "2055-12-30",
+   "to": "2014-07-01",
+   "days": -15157,
+   "weeks": 2165,
+   "and_days": 2,
+   "weekdays": -10827
+  },
+  {
+   "from": "2078-02-04",
+   "to": "2017-10-19",
+   "days": -22023,
+   "weeks": 3146,
+   "and_days": 1,
+   "weekdays": -15731
+  },
+  {
+   "from": "2044-01-14",
+   "to": "2038-02-04",
+   "days": -2170,
+   "weeks": 310,
+   "and_days": 0,
+   "weekdays": -1550
+  },
+  {
+   "from": "2079-07-02",
+   "to": "2050-08-27",
+   "days": -10536,
+   "weeks": 1505,
+   "and_days": 1,
+   "weekdays": -7525
+  },
+  {
+   "from": "1987-03-19",
+   "to": "1982-05-03",
+   "days": -1781,
+   "weeks": 254,
+   "and_days": 3,
+   "weekdays": -1273
+  },
+  {
+   "from": "2021-02-07",
+   "to": "2013-03-03",
+   "days": -2898,
+   "weeks": 414,
+   "and_days": 0,
+   "weekdays": -2070
+  },
+  {
+   "from": "2050-08-27",
+   "to": "2018-05-28",
+   "days": -11779,
+   "weeks": 1682,
+   "and_days": 5,
+   "weekdays": -8415
+  },
+  {
+   "from": "2041-03-21",
+   "to": "2050-08-27",
+   "days": 3446,
+   "weeks": 492,
+   "and_days": 2,
+   "weekdays": 2462
+  },
+  {
+   "from": "2048-03-31",
+   "to": "2072-10-18",
+   "days": 8967,
+   "weeks": 1281,
+   "and_days": 0,
+   "weekdays": 6405
+  },
+  {
+   "from": "2060-11-19",
+   "to": "2026-12-14",
+   "days": -12394,
+   "weeks": 1770,
+   "and_days": 4,
+   "weekdays": -8854
+  },
+  {
+   "from": "9999-12-31",
+   "to": "2046-04-27",
+   "days": -2905021,
+   "weeks": 415003,
+   "and_days": 0,
+   "weekdays": -2075015
+  },
+  {
+   "from": "2063-08-23",
+   "to": "2045-01-17",
+   "days": -6792,
+   "weeks": 970,
+   "and_days": 2,
+   "weekdays": -4852
+  },
+  {
+   "from": "2048-03-31",
+   "to": "2051-10-16",
+   "days": 1294,
+   "weeks": 184,
+   "and_days": 6,
+   "weekdays": 924
+  },
+  {
+   "from": "1973-11-14",
+   "to": "2050-11-02",
+   "days": 28112,
+   "weeks": 4016,
+   "and_days": 0,
+   "weekdays": 20080
+  },
+  {
+   "from": "2020-03-02",
+   "to": "2027-01-03",
+   "days": 2498,
+   "weeks": 356,
+   "and_days": 6,
+   "weekdays": 1785
+  },
+  {
+   "from": "2076-10-06",
+   "to": "1975-06-19",
+   "days": -37000,
+   "weeks": 5285,
+   "and_days": 5,
+   "weekdays": -26428
+  },
+  {
+   "from": "2040-06-15",
+   "to": "1996-06-04",
+   "days": -16082,
+   "weeks": 2297,
+   "and_days": 3,
+   "weekdays": -11488
+  },
+  {
+   "from": "2020-05-05",
+   "to": "2027-01-01",
+   "days": 2432,
+   "weeks": 347,
+   "and_days": 3,
+   "weekdays": 1738
+  },
+  {
+   "from": "1987-03-19",
+   "to": "2052-03-16",
+   "days": 23739,
+   "weeks": 3391,
+   "and_days": 2,
+   "weekdays": 16957
+  },
+  {
+   "from": "2028-12-31",
+   "to": "2078-11-10",
+   "days": 18211,
+   "weeks": 2601,
+   "and_days": 4,
+   "weekdays": 13008
+  },
+  {
+   "from": "2049-06-25",
+   "to": "2049-06-25",
+   "days": 0,
+   "weeks": 0,
+   "and_days": 0,
+   "weekdays": 0
+  },
+  {
+   "from": "1981-11-29",
+   "to": "2025-11-04",
+   "days": 16046,
+   "weeks": 2292,
+   "and_days": 2,
+   "weekdays": 11461
+  },
+  {
+   "from": "2002-06-06",
+   "to": "2048-08-17",
+   "days": 16874,
+   "weeks": 2410,
+   "and_days": 4,
+   "weekdays": 12052
+  },
+  {
+   "from": "2052-05-17",
+   "to": "2000-02-29",
+   "days": -19071,
+   "weeks": 2724,
+   "and_days": 3,
+   "weekdays": -13623
+  },
+  {
+   "from": "2015-07-29",
+   "to": "1900-02-28",
+   "days": -42154,
+   "weeks": 6022,
+   "and_days": 0,
+   "weekdays": -30110
+  },
+  {
+   "from": "1982-05-03",
+   "to": "1997-04-11",
+   "days": 5457,
+   "weeks": 779,
+   "and_days": 4,
+   "weekdays": 3899
+  },
+  {
+   "from": "2076-04-18",
+   "to": "2026-12-28",
+   "days": -18009,
+   "weeks": 2572,
+   "and_days": 5,
+   "weekdays": -12865
+  },
+  {
+   "from": "9999-12-31",
+   "to": "1971-07-09",
+   "days": -2932342,
+   "weeks": 418906,
+   "and_days": 0,
+   "weekdays": -2094530
+  },
+  {
+   "from": "2008-09-06",
+   "to": "2072-02-11",
+   "days": 23168,
+   "weeks": 3309,
+   "and_days": 5,
+   "weekdays": 16548
+  },
+  {
+   "from": "2012-05-19",
+   "to": "2020-05-05",
+   "days": 2908,
+   "weeks": 415,
+   "and_days": 3,
+   "weekdays": 2076
+  },
+  {
+   "from": "2076-10-06",
+   "to": "2060-11-19",
+   "days": -5800,
+   "weeks": 828,
+   "and_days": 4,
+   "weekdays": -4142
+  },
+  {
+   "from": "1993-06-28",
+   "to": "1974-05-18",
+   "days": -6981,
+   "weeks": 997,
+   "and_days": 2,
+   "weekdays": -4985
+  },
+  {
+   "from": "2044-01-14",
+   "to": "2045-01-17",
+   "days": 369,
+   "weeks": 52,
+   "and_days": 5,
+   "weekdays": 263
+  },
+  {
+   "from": "2041-03-21",
+   "to": "2056-01-16",
+   "days": 5414,
+   "weeks": 773,
+   "and_days": 3,
+   "weekdays": 3867
+  },
+  {
+   "from": "1600-02-29",
+   "to": "1992-06-30",
+   "days": 143297,
+   "weeks": 20471,
+   "and_days": 0,
+   "weekdays": 102355
+  },
+  {
+   "from": "2056-01-16",
+   "to": "2032-03-23",
+   "days": -8699,
+   "weeks": 1242,
+   "and_days": 5,
+   "weekdays": -6214
+  },
+  {
+   "from": "2008-09-06",
+   "to": "2075-08-04",
+   "days": 24438,
+   "weeks": 3491,
+   "and_days": 1,
+   "weekdays": 17455
+  },
+  {
+   "from": "2031-01-15",
+   "to": "1999-09-17",
+   "days": -11443,
+   "weeks": 1634,
+   "and_days": 5,
+   "weekdays": -8173
+  },
+  {
+   "from": "2040-02-13",
+   "to": "1975-11-21",
+   "days": -23460,
+   "weeks": 3351,
+   "and_days": 3,
+   "weekdays": -16756
+  },
+  {
+   "from": "1992-03-15",
+   "to": "2048-08-17",
+   "days": 20609,
+   "weeks": 2944,
+   "and_days": 1,
+   "weekdays": 14720
+  },
+  {
+   "from": "2012-05-19",
+   "to": "1977-04-02",
+   "days": -12831,
+   "weeks": 1833,
+   "and_days": 0,
+   "weekdays": -9165
+  },
+  {
+   "from": "2002-09-23",
+   "to": "1977-04-02",
+   "days": -9305,
+   "weeks": 1329,
+   "and_days": 2,
+   "weekdays": -6645
+  },
+  {
+   "from": "1993-06-28",
+   "to": "2017-10-19",
+   "days": 8879,
+   "weeks": 1268,
+   "and_days": 3,
+   "weekdays": 6343
+  },
+  {
+   "from": "2076-10-06",
+   "to": "2010-06-30",
+   "days": -24205,
+   "weeks": 3457,
+   "and_days": 6,
+   "weekdays": -17289
+  },
+  {
+   "from": "2057-02-04",
+   "to": "1974-05-18",
+   "days": -30213,
+   "weeks": 4316,
+   "and_days": 1,
+   "weekdays": -21580
+  },
+  {
+   "from": "2037-04-20",
+   "to": "2015-07-29",
+   "days": -7936,
+   "weeks": 1133,
+   "and_days": 5,
+   "weekdays": -5668
+  },
+  {
+   "from": "2072-10-18",
+   "to": "2059-06-29",
+   "days": -4860,
+   "weeks": 694,
+   "and_days": 2,
+   "weekdays": -3471
+  },
+  {
+   "from": "2079-07-02",
+   "to": "2040-02-13",
+   "days": -14384,
+   "weeks": 2054,
+   "and_days": 6,
+   "weekdays": -10275
+  },
+  {
+   "from": "2071-12-09",
+   "to": "1600-02-29",
+   "days": -172313,
+   "weeks": 24616,
+   "and_days": 1,
+   "weekdays": -123081
+  },
+  {
+   "from": "1973-11-14",
+   "to": "2057-02-04",
+   "days": 30398,
+   "weeks": 4342,
+   "and_days": 4,
+   "weekdays": 21713
+  },
+  {
+   "from": "2017-04-11",
+   "to": "2021-09-13",
+   "days": 1616,
+   "weeks": 230,
+   "and_days": 6,
+   "weekdays": 1154
+  },
+  {
+   "from": "1974-05-18",
+   "to": "1971-11-18",
+   "days": -912,
+   "weeks": 130,
+   "and_days": 2,
+   "weekdays": -652
+  },
+  {
+   "from": "1993-06-28",
+   "to": "2078-02-04",
+   "days": 30902,
+   "weeks": 4414,
+   "and_days": 4,
+   "weekdays": 22074
+  },
+  {
+   "from": "2072-09-23",
+   "to": "2027-01-01",
+   "days": -16702,
+   "weeks": 2386,
+   "and_days": 0,
+   "weekdays": -11930
+  },
+  {
+   "from": "2019-03-10",
+   "to": "2059-01-25",
+   "days": 14566,
+   "weeks": 2080,
+   "and_days": 6,
+   "weekdays": 10405
+  },
+  {
+   "from": "2008-09-06",
+   "to": "2033-12-26",
+   "days": 9242,
+   "weeks": 1320,
+   "and_days": 2,
+   "weekdays": 6600
+  },
+  {
+   "from": "2076-04-18",
+   "to": "1983-05-15",
+   "days": -33942,
+   "weeks": 4848,
+   "and_days": 6,
+   "weekdays": -24245
+  },
+  {
+   "from": "1971-07-09",
+   "to": "1996-06-12",
+   "days": 9105,
+   "weeks": 1300,
+   "and_days": 5,
+   "weekdays": 6503
+  },
+  {
+   "from": "2024-05-10",
+   "to": "2005-01-26",
+   "days": -7044,
+   "weeks": 1006,
+   "and_days": 2,
+   "weekdays": -5032
+  },
+  {
+   "from": "2023-07-12",
+   "to": "1997-04-11",
+   "days": -9588,
+   "weeks": 1369,
+   "and_days": 5,
+   "weekdays": -6848
+  },
+  {
+   "from": "2026-10-03",
+   "to": "2055-12-30",
+   "days": 10680,
+   "weeks": 1525,
+   "and_days": 5,
+   "weekdays": 7628
+  },
+  {
+   "from": "2013-03-03",
+   "to": "2021-02-07",
+   "days": 2898,
+   "weeks": 414,
+   "and_days": 0,
+   "weekdays": 2070
+  }
+ ],
+ "until": [
+  {
+   "what": "1972-07-24",
+   "today": "2018-05-28",
+   "yearly": false,
+   "date": "1972-07-24",
+   "days": -16744
+  },
+  {
+   "what": "1972-07-24",
+   "today": "2018-05-28",
+   "yearly": true,
+   "date": "2018-07-24",
+   "days": 57
+  },
+  {
+   "what": "2007-09-30",
+   "today": "1975-06-19",
+   "yearly": false,
+   "date": "2007-09-30",
+   "days": 11791
+  },
+  {
+   "what": "2007-09-30",
+   "today": "1975-06-19",
+   "yearly": true,
+   "date": "1975-09-30",
+   "days": 103
+  },
+  {
+   "what": "2075-08-04",
+   "today": "2005-08-21",
+   "yearly": false,
+   "date": "2075-08-04",
+   "days": 25550
+  },
+  {
+   "what": "2075-08-04",
+   "today": "2005-08-21",
+   "yearly": true,
+   "date": "2006-08-04",
+   "days": 348
+  },
+  {
+   "what": "2038-05-12",
+   "today": "2048-08-17",
+   "yearly": false,
+   "date": "2038-05-12",
+   "days": -3750
+  },
+  {
+   "what": "2038-05-12",
+   "today": "2048-08-17",
+   "yearly": true,
+   "date": "2049-05-12",
+   "days": 268
+  },
+  {
+   "what": "2048-03-24",
+   "today": "1973-11-14",
+   "yearly": false,
+   "date": "2048-03-24",
+   "days": 27159
+  },
+  {
+   "what": "2048-03-24",
+   "today": "1973-11-14",
+   "yearly": true,
+   "date": "1974-03-24",
+   "days": 130
+  },
+  {
+   "what": "1975-07-01",
+   "today": "2076-03-26",
+   "yearly": false,
+   "date": "1975-07-01",
+   "days": -36794
+  },
+  {
+   "what": "1975-07-01",
+   "today": "2076-03-26",
+   "yearly": true,
+   "date": "2076-07-01",
+   "days": 97
+  },
+  {
+   "what": "2027-01-01",
+   "today": "1984-11-10",
+   "yearly": false,
+   "date": "2027-01-01",
+   "days": 15392
+  },
+  {
+   "what": "2027-01-01",
+   "today": "1984-11-10",
+   "yearly": true,
+   "date": "1985-01-01",
+   "days": 52
+  },
+  {
+   "what": "2077-11-07",
+   "today": "1970-05-13",
+   "yearly": false,
+   "date": "2077-11-07",
+   "days": 39260
+  },
+  {
+   "what": "2077-11-07",
+   "today": "1970-05-13",
+   "yearly": true,
+   "date": "1970-11-07",
+   "days": 178
+  },
+  {
+   "what": "9999-12-31",
+   "today": "1972-07-24",
+   "yearly": false,
+   "date": "9999-12-31",
+   "days": 2931961
+  },
+  {
+   "what": "9999-12-31",
+   "today": "1972-07-24",
+   "yearly": true,
+   "date": "1972-12-31",
+   "days": 160
+  },
+  {
+   "what": "1977-04-02",
+   "today": "2075-08-04",
+   "yearly": false,
+   "date": "1977-04-02",
+   "days": -35918
+  },
+  {
+   "what": "1977-04-02",
+   "today": "2075-08-04",
+   "yearly": true,
+   "date": "2076-04-02",
+   "days": 242
+  },
+  {
+   "what": "2019-02-11",
+   "today": "1975-07-01",
+   "yearly": false,
+   "date": "2019-02-11",
+   "days": 15931
+  },
+  {
+   "what": "2019-02-11",
+   "today": "1975-07-01",
+   "yearly": true,
+   "date": "1976-02-11",
+   "days": 225
+  },
+  {
+   "what": "2079-06-28",
+   "today": "2033-08-03",
+   "yearly": false,
+   "date": "2079-06-28",
+   "days": 16765
+  },
+  {
+   "what": "2079-06-28",
+   "today": "2033-08-03",
+   "yearly": true,
+   "date": "2034-06-28",
+   "days": 329
+  },
+  {
+   "what": "1993-06-28",
+   "today": "2038-05-12",
+   "yearly": false,
+   "date": "1993-06-28",
+   "days": -16389
+  },
+  {
+   "what": "1993-06-28",
+   "today": "2038-05-12",
+   "yearly": true,
+   "date": "2038-06-28",
+   "days": 47
+  },
+  {
+   "what": "2022-07-19",
+   "today": "2020-03-02",
+   "yearly": false,
+   "date": "2022-07-19",
+   "days": 869
+  },
+  {
+   "what": "2022-07-19",
+   "today": "2020-03-02",
+   "yearly": true,
+   "date": "2020-07-19",
+   "days": 139
+  },
+  {
+   "what": "2076-03-26",
+   "today": "1993-06-28",
+   "yearly": false,
+   "date": "2076-03-26",
+   "days": 30222
+  },
+  {
+   "what": "2076-03-26",
+   "today": "1993-06-28",
+   "yearly": true,
+   "date": "1994-03-26",
+   "days": 271
+  },
+  {
+   "what": "1996-06-04",
+   "today": "2014-07-28",
+   "yearly": false,
+   "date": "1996-06-04",
+   "days": -6628
+  },
+  {
+   "what": "1996-06-04",
+   "today": "2014-07-28",
+   "yearly": true,
+   "date": "2015-06-04",
+   "days": 311
+  },
+  {
+   "what": "2049-06-25",
+   "today": "2039-02-08",
+   "yearly": false,
+   "date": "2049-06-25",
+   "days": 3790
+  },
+  {
+   "what": "2049-06-25",
+   "today": "2039-02-08",
+   "yearly": true,
+   "date": "2039-06-25",
+   "days": 137
+  },
+  {
+   "what": "1996-06-04",
+   "today": "2031-01-15",
+   "yearly": false,
+   "date": "1996-06-04",
+   "days": -12643
+  },
+  {
+   "what": "1996-06-04",
+   "today": "2031-01-15",
+   "yearly": true,
+   "date": "2031-06-04",
+   "days": 140
+  },
+  {
+   "what": "2003-11-02",
+   "today": "2072-02-11",
+   "yearly": false,
+   "date": "2003-11-02",
+   "days": -24938
+  },
+  {
+   "what": "2003-11-02",
+   "today": "2072-02-11",
+   "yearly": true,
+   "date": "2072-11-02",
+   "days": 265
+  },
+  {
+   "what": "2038-02-04",
+   "today": "2019-03-10",
+   "yearly": false,
+   "date": "2038-02-04",
+   "days": 6906
+  },
+  {
+   "what": "2038-02-04",
+   "today": "2019-03-10",
+   "yearly": true,
+   "date": "2020-02-04",
+   "days": 331
+  },
+  {
+   "what": "2043-12-30",
+   "today": "2079-06-28",
+   "yearly": false,
+   "date": "2043-12-30",
+   "days": -12964
+  },
+  {
+   "what": "2043-12-30",
+   "today": "2079-06-28",
+   "yearly": true,
+   "date": "2079-12-30",
+   "days": 185
+  },
+  {
+   "what": "1997-04-11",
+   "today": "2025-11-04",
+   "yearly": false,
+   "date": "1997-04-11",
+   "days": -10434
+  },
+  {
+   "what": "1997-04-11",
+   "today": "2025-11-04",
+   "yearly": true,
+   "date": "2026-04-11",
+   "days": 158
+  },
+  {
+   "what": "2040-02-13",
+   "today": "2013-03-03",
+   "yearly": false,
+   "date": "2040-02-13",
+   "days": 9843
+  },
+  {
+   "what": "2040-02-13",
+   "today": "2013-03-03",
+   "yearly": true,
+   "date": "2014-02-13",
+   "days": 347
+  },
+  {
+   "what": "2040-06-15",
+   "today": "2014-07-01",
+   "yearly": false,
+   "date": "2040-06-15",
+   "days": 9481
+  },
+  {
+   "what": "2040-06-15",
+   "today": "2014-07-01",
+   "yearly": true,
+   "date": "2015-06-15",
+   "days": 349
+  },
+  {
+   "what": "2050-08-27",
+   "today": "1971-07-09",
+   "yearly": false,
+   "date": "2050-08-27",
+   "days": 28904
+  },
+  {
+   "what": "2050-08-27",
+   "today": "1971-07-09",
+   "yearly": true,
+   "date": "1971-08-27",
+   "days": 49
+  },
+  {
+   "what": "2059-06-29",
+   "today": "2046-04-27",
+   "yearly": false,
+   "date": "2059-06-29",
+   "days": 4811
+  },
+  {
+   "what": "2059-06-29",
+   "today": "2046-04-27",
+   "yearly": true,
+   "date": "2046-06-29",
+   "days": 63
+  },
+  {
+   "what": "2050-11-02",
+   "today": "2041-08-21",
+   "yearly": false,
+   "date": "2050-11-02",
+   "days": 3360
+  },
+  {
+   "what": "2050-11-02",
+   "today": "2041-08-21",
+   "yearly": true,
+   "date": "2041-11-02",
+   "days": 73
+  },
+  {
+   "what": "2057-02-04",
+   "today": "2008-09-06",
+   "yearly": false,
+   "date": "2057-02-04",
+   "days": 17683
+  },
+  {
+   "what": "2057-02-04",
+   "today": "2008-09-06",
+   "yearly": true,
+   "date": "2009-02-04",
+   "days": 151
+  },
+  {
+   "what": "2033-12-26",
+   "today": "1982-03-05",
+   "yearly": false,
+   "date": "2033-12-26",
+   "days": 18924
+  },
+  {
+   "what": "2033-12-26",
+   "today": "1982-03-05",
+   "yearly": true,
+   "date": "1982-12-26",
+   "days": 296
+  },
+  {
+   "what": "2019-03-10",
+   "today": "2025-11-04",
+   "yearly": false,
+   "date": "2019-03-10",
+   "days": -2431
+  },
+  {
+   "what": "2019-03-10",
+   "today": "2025-11-04",
+   "yearly": true,
+   "date": "2026-03-10",
+   "days": 126
+  },
+  {
+   "what": "1600-02-29",
+   "today": "2026-10-03",
+   "yearly": false,
+   "date": "1600-02-29",
+   "days": -155810
+  },
+  {
+   "what": "1600-02-29",
+   "today": "2026-10-03",
+   "yearly": true,
+   "date": "2027-02-28",
+   "days": 148
+  },
+  {
+   "what": "2076-10-06",
+   "today": "2035-11-29",
+   "yearly": false,
+   "date": "2076-10-06",
+   "days": 14922
+  },
+  {
+   "what": "2076-10-06",
+   "today": "2035-11-29",
+   "yearly": true,
+   "date": "2036-10-06",
+   "days": 312
+  },
+  {
+   "what": "2002-06-06",
+   "today": "1975-06-19",
+   "yearly": false,
+   "date": "2002-06-06",
+   "days": 9849
+  },
+  {
+   "what": "2002-06-06",
+   "today": "1975-06-19",
+   "yearly": true,
+   "date": "1976-06-06",
+   "days": 353
+  },
+  {
+   "what": "1900-02-28",
+   "today": "1996-06-04",
+   "yearly": false,
+   "date": "1900-02-28",
+   "days": -35160
+  },
+  {
+   "what": "1900-02-28",
+   "today": "1996-06-04",
+   "yearly": true,
+   "date": "1997-02-28",
+   "days": 269
+  },
+  {
+   "what": "2072-10-18",
+   "today": "2002-09-23",
+   "yearly": false,
+   "date": "2072-10-18",
+   "days": 25593
+  },
+  {
+   "what": "2072-10-18",
+   "today": "2002-09-23",
+   "yearly": true,
+   "date": "2002-10-18",
+   "days": 25
+  },
+  {
+   "what": "2012-11-05",
+   "today": "2032-03-23",
+   "yearly": false,
+   "date": "2012-11-05",
+   "days": -7078
+  },
+  {
+   "what": "2012-11-05",
+   "today": "2032-03-23",
+   "yearly": true,
+   "date": "2032-11-05",
+   "days": 227
+  },
+  {
+   "what": "2077-11-07",
+   "today": "2056-01-16",
+   "yearly": false,
+   "date": "2077-11-07",
+   "days": 7966
+  },
+  {
+   "what": "2077-11-07",
+   "today": "2056-01-16",
+   "yearly": true,
+   "date": "2056-11-07",
+   "days": 296
+  },
+  {
+   "what": "2076-12-31",
+   "today": "2005-01-26",
+   "yearly": false,
+   "date": "2076-12-31",
+   "days": 26272
+  },
+  {
+   "what": "2076-12-31",
+   "today": "2005-01-26",
+   "yearly": true,
+   "date": "2005-12-31",
+   "days": 339
+  },
+  {
+   "what": "2049-06-25",
+   "today": "2019-03-10",
+   "yearly": false,
+   "date": "2049-06-25",
+   "days": 11065
+  },
+  {
+   "what": "2049-06-25",
+   "today": "2019-03-10",
+   "yearly": true,
+   "date": "2019-06-25",
+   "days": 107
+  },
+  {
+   "what": "1993-06-28",
+   "today": "2021-02-07",
+   "yearly": false,
+   "date": "1993-06-28",
+   "days": -10086
+  },
+  {
+   "what": "1993-06-28",
+   "today": "2021-02-07",
+   "yearly": true,
+   "date": "2021-06-28",
+   "days": 141
+  },
+  {
+   "what": "2059-06-29",
+   "today": "2002-09-23",
+   "yearly": false,
+   "date": "2059-06-29",
+   "days": 20733
+  },
+  {
+   "what": "2059-06-29",
+   "today": "2002-09-23",
+   "yearly": true,
+   "date": "2003-06-29",
+   "days": 279
+  },
+  {
+   "what": "2056-01-16",
+   "today": "2005-08-21",
+   "yearly": false,
+   "date": "2056-01-16",
+   "days": 18410
+  },
+  {
+   "what": "2056-01-16",
+   "today": "2005-08-21",
+   "yearly": true,
+   "date": "2006-01-16",
+   "days": 148
+  },
+  {
+   "what": "2056-01-16",
+   "today": "2002-09-23",
+   "yearly": false,
+   "date": "2056-01-16",
+   "days": 19473
+  },
+  {
+   "what": "2056-01-16",
+   "today": "2002-09-23",
+   "yearly": true,
+   "date": "2003-01-16",
+   "days": 115
+  },
+  {
+   "what": "2027-01-01",
+   "today": "2002-09-23",
+   "yearly": false,
+   "date": "2027-01-01",
+   "days": 8866
+  },
+  {
+   "what": "2027-01-01",
+   "today": "2002-09-23",
+   "yearly": true,
+   "date": "2003-01-01",
+   "days": 100
+  },
+  {
+   "what": "2013-03-03",
+   "today": "2005-08-21",
+   "yearly": false,
+   "date": "2013-03-03",
+   "days": 2751
+  },
+  {
+   "what": "2013-03-03",
+   "today": "2005-08-21",
+   "yearly": true,
+   "date": "2006-03-03",
+   "days": 194
+  },
+  {
+   "what": "2050-08-27",
+   "today": "2018-05-28",
+   "yearly": false,
+   "date": "2050-08-27",
+   "days": 11779
+  },
+  {
+   "what": "2050-08-27",
+   "today": "2018-05-28",
+   "yearly": true,
+   "date": "2018-08-27",
+   "days": 91
+  },
+  {
+   "what": "1900-02-28",
+   "today": "2017-10-19",
+   "yearly": false,
+   "date": "1900-02-28",
+   "days": -42967
+  },
+  {
+   "what": "1900-02-28",
+   "today": "2017-10-19",
+   "yearly": true,
+   "date": "2018-02-28",
+   "days": 132
+  },
+  {
+   "what": "2007-09-30",
+   "today": "1974-05-18",
+   "yearly": false,
+   "date": "2007-09-30",
+   "days": 12188
+  },
+  {
+   "what": "2007-09-30",
+   "today": "1974-05-18",
+   "yearly": true,
+   "date": "1974-09-30",
+   "days": 135
+  },
+  {
+   "what": "2002-08-28",
+   "today": "2032-03-23",
+   "yearly": false,
+   "date": "2002-08-28",
+   "days": -10800
+  },
+  {
+   "what": "2002-08-28",
+   "today": "2032-03-23",
+   "yearly": true,
+   "date": "2032-08-28",
+   "days": 158
+  },
+  {
+   "what": "1971-07-09",
+   "today": "2037-07-01",
+   "yearly": false,
+   "date": "1971-07-09",
+   "days": -24099
+  },
+  {
+   "what": "1971-07-09",
+   "today": "2037-07-01",
+   "yearly": true,
+   "date": "2037-07-09",
+   "days": 8
+  },
+  {
+   "what": "2064-11-06",
+   "today": "2048-03-31",
+   "yearly": false,
+   "date": "2064-11-06",
+   "days": 6064
+  },
+  {
+   "what": "2064-11-06",
+   "today": "2048-03-31",
+   "yearly": true,
+   "date": "2048-11-06",
+   "days": 220
+  },
+  {
+   "what": "2037-07-01",
+   "today": "2055-12-30",
+   "yearly": false,
+   "date": "2037-07-01",
+   "days": -6756
+  },
+  {
+   "what": "2037-07-01",
+   "today": "2055-12-30",
+   "yearly": true,
+   "date": "2056-07-01",
+   "days": 184
+  },
+  {
+   "what": "2078-02-04",
+   "today": "2024-05-10",
+   "yearly": false,
+   "date": "2078-02-04",
+   "days": 19628
+  },
+  {
+   "what": "2078-02-04",
+   "today": "2024-05-10",
+   "yearly": true,
+   "date": "2025-02-04",
+   "days": 270
+  },
+  {
+   "what": "1977-04-02",
+   "today": "1975-06-19",
+   "yearly": false,
+   "date": "1977-04-02",
+   "days": 653
+  },
+  {
+   "what": "1977-04-02",
+   "today": "1975-06-19",
+   "yearly": true,
+   "date": "1976-04-02",
+   "days": 288
+  },
+  {
+   "what": "2015-07-29",
+   "today": "2050-11-02",
+   "yearly": false,
+   "date": "2015-07-29",
+   "days": -12880
+  },
+  {
+   "what": "2015-07-29",
+   "today": "2050-11-02",
+   "yearly": true,
+   "date": "2051-07-29",
+   "days": 269
+  },
+  {
+   "what": "1999-09-17",
+   "today": "2078-11-10",
+   "yearly": false,
+   "date": "1999-09-17",
+   "days": -28909
+  },
+  {
+   "what": "1999-09-17",
+   "today": "2078-11-10",
+   "yearly": true,
+   "date": "2079-09-17",
+   "days": 311
+  },
+  {
+   "what": "2050-12-29",
+   "today": "2015-07-29",
+   "yearly": false,
+   "date": "2050-12-29",
+   "days": 12937
+  },
+  {
+   "what": "2050-12-29",
+   "today": "2015-07-29",
+   "yearly": true,
+   "date": "2015-12-29",
+   "days": 153
+  },
+  {
+   "what": "2041-08-21",
+   "today": "2000-02-27",
+   "yearly": false,
+   "date": "2041-08-21",
+   "days": 15151
+  },
+  {
+   "what": "2041-08-21",
+   "today": "2000-02-27",
+   "yearly": true,
+   "date": "2000-08-21",
+   "days": 176
+  },
+  {
+   "what": "2026-10-27",
+   "today": "2052-03-16",
+   "yearly": false,
+   "date": "2026-10-27",
+   "days": -9272
+  },
+  {
+   "what": "2026-10-27",
+   "today": "2052-03-16",
+   "yearly": true,
+   "date": "2052-10-27",
+   "days": 225
+  },
+  {
+   "what": "2005-01-26",
+   "today": "2076-12-31",
+   "yearly": false,
+   "date": "2005-01-26",
+   "days": -26272
+  },
+  {
+   "what": "2005-01-26",
+   "today": "2076-12-31",
+   "yearly": true,
+   "date": "2077-01-26",
+   "days": 26
+  },
+  {
+   "what": "2015-03-15",
+   "today": "1970-05-13",
+   "yearly": false,
+   "date": "2015-03-15",
+   "days": 16377
+  },
+  {
+   "what": "2015-03-15",
+   "today": "1970-05-13",
+   "yearly": true,
+   "date": "1971-03-15",
+   "days": 306
+  },
+  {
+   "what": "2019-03-10",
+   "today": "2003-06-20",
+   "yearly": false,
+   "date": "2019-03-10",
+   "days": 5742
+  },
+  {
+   "what": "2019-03-10",
+   "today": "2003-06-20",
+   "yearly": true,
+   "date": "2004-03-10",
+   "days": 264
+  },
+  {
+   "what": "1970-05-13",
+   "today": "2026-04-03",
+   "yearly": false,
+   "date": "1970-05-13",
+   "days": -20414
+  },
+  {
+   "what": "1970-05-13",
+   "today": "2026-04-03",
+   "yearly": true,
+   "date": "2026-05-13",
+   "days": 40
+  },
+  {
+   "what": "1972-06-30",
+   "today": "2035-11-29",
+   "yearly": false,
+   "date": "1972-06-30",
+   "days": -23162
+  },
+  {
+   "what": "1972-06-30",
+   "today": "2035-11-29",
+   "yearly": true,
+   "date": "2036-06-30",
+   "days": 214
+  },
+  {
+   "what": "2077-11-07",
+   "today": "2014-07-01",
+   "yearly": false,
+   "date": "2077-11-07",
+   "days": 23140
+  },
+  {
+   "what": "2077-11-07",
+   "today": "2014-07-01",
+   "yearly": true,
+   "date": "2014-11-07",
+   "days": 129
+  },
+  {
+   "what": "1975-06-19",
+   "today": "1971-07-09",
+   "yearly": false,
+   "date": "1975-06-19",
+   "days": 1441
+  },
+  {
+   "what": "1975-06-19",
+   "today": "1971-07-09",
+   "yearly": true,
+   "date": "1972-06-19",
+   "days": 346
+  },
+  {
+   "what": "2072-10-18",
+   "today": "2076-03-26",
+   "yearly": false,
+   "date": "2072-10-18",
+   "days": -1255
+  },
+  {
+   "what": "2072-10-18",
+   "today": "2076-03-26",
+   "yearly": true,
+   "date": "2076-10-18",
+   "days": 206
+  },
+  {
+   "what": "1990-04-01",
+   "today": "2012-05-19",
+   "yearly": false,
+   "date": "1990-04-01",
+   "days": -8084
+  },
+  {
+   "what": "1990-04-01",
+   "today": "2012-05-19",
+   "yearly": true,
+   "date": "2013-04-01",
+   "days": 317
+  },
+  {
+   "what": "2048-08-17",
+   "today": "2055-12-30",
+   "yearly": false,
+   "date": "2048-08-17",
+   "days": -2691
+  },
+  {
+   "what": "2048-08-17",
+   "today": "2055-12-30",
+   "yearly": true,
+   "date": "2056-08-17",
+   "days": 231
+  },
+  {
+   "what": "1996-10-19",
+   "today": "2052-03-16",
+   "yearly": false,
+   "date": "1996-10-19",
+   "days": -20237
+  },
+  {
+   "what": "1996-10-19",
+   "today": "2052-03-16",
+   "yearly": true,
+   "date": "2052-10-19",
+   "days": 217
+  },
+  {
+   "what": "2039-02-08",
+   "today": "2017-04-11",
+   "yearly": false,
+   "date": "2039-02-08",
+   "days": 7973
+  },
+  {
+   "what": "2039-02-08",
+   "today": "2017-04-11",
+   "yearly": true,
+   "date": "2018-02-08",
+   "days": 303
+  },
+  {
+   "what": "2059-06-29",
+   "today": "2015-07-29",
+   "yearly": false,
+   "date": "2059-06-29",
+   "days": 16041
+  },
+  {
+   "what": "2059-06-29",
+   "today": "2015-07-29",
+   "yearly": true,
+   "date": "2016-06-29",
+   "days": 336
+  },
+  {
+   "what": "2059-06-29",
+   "today": "2002-05-23",
+   "yearly": false,
+   "date": "2059-06-29",
+   "days": 20856
+  },
+  {
+   "what": "2059-06-29",
+   "today": "2002-05-23",
+   "yearly": true,
+   "date": "2002-06-29",
+   "days": 37
+  },
+  {
+   "what": "1990-04-01",
+   "today": "2079-07-02",
+   "yearly": false,
+   "date": "1990-04-01",
+   "days": -32599
+  },
+  {
+   "what": "1990-04-01",
+   "today": "2079-07-02",
+   "yearly": true,
+   "date": "2080-04-01",
+   "days": 274
+  },
+  {
+   "what": "2038-05-12",
+   "today": "2013-03-03",
+   "yearly": false,
+   "date": "2038-05-12",
+   "days": 9201
+  },
+  {
+   "what": "2038-05-12",
+   "today": "2013-03-03",
+   "yearly": true,
+   "date": "2013-05-12",
+   "days": 70
+  },
+  {
+   "what": "2038-05-12",
+   "today": "2022-07-19",
+   "yearly": false,
+   "date": "2038-05-12",
+   "days": 5776
+  },
+  {
+   "what": "2038-05-12",
+   "today": "2022-07-19",
+   "yearly": true,
+   "date": "2023-05-12",
+   "days": 297
+  },
+  {
+   "what": "2035-11-29",
+   "today": "2075-08-04",
+   "yearly": false,
+   "date": "2035-11-29",
+   "days": -14493
+  },
+  {
+   "what": "2035-11-29",
+   "today": "2075-08-04",
+   "yearly": true,
+   "date": "2075-11-29",
+   "days": 117
+  },
+  {
+   "what": "2049-06-25",
+   "today": "1994-11-27",
+   "yearly": false,
+   "date": "2049-06-25",
+   "days": 19934
+  },
+  {
+   "what": "2049-06-25",
+   "today": "1994-11-27",
+   "yearly": true,
+   "date": "1995-06-25",
+   "days": 210
+  },
+  {
+   "what": "2071-12-09",
+   "today": "2044-01-14",
+   "yearly": false,
+   "date": "2071-12-09",
+   "days": 10191
+  },
+  {
+   "what": "2071-12-09",
+   "today": "2044-01-14",
+   "yearly": true,
+   "date": "2044-12-09",
+   "days": 330
+  },
+  {
+   "what": "1974-05-18",
+   "today": "2076-04-18",
+   "yearly": false,
+   "date": "1974-05-18",
+   "days": -37226
+  },
+  {
+   "what": "1974-05-18",
+   "today": "2076-04-18",
+   "yearly": true,
+   "date": "2076-05-18",
+   "days": 30
+  }
+ ],
+ "progress": [
+  {
+   "year": 1,
+   "day": 1,
+   "days_in_year": 365,
+   "percent": 0.3,
+   "days_left": 364
+  },
+  {
+   "year": 1600,
+   "day": 60,
+   "days_in_year": 366,
+   "percent": 16.4,
+   "days_left": 306
+  },
+  {
+   "year": 1900,
+   "day": 59,
+   "days_in_year": 365,
+   "percent": 16.2,
+   "days_left": 306
+  },
+  {
+   "year": 2000,
+   "day": 60,
+   "days_in_year": 366,
+   "percent": 16.4,
+   "days_left": 306
+  },
+  {
+   "year": 2020,
+   "day": 126,
+   "days_in_year": 366,
+   "percent": 34.4,
+   "days_left": 240
+  },
+  {
+   "year": 2026,
+   "day": 348,
+   "days_in_year": 365,
+   "percent": 95.3,
+   "days_left": 17
+  },
+  {
+   "year": 2026,
+   "day": 362,
+   "days_in_year": 365,
+   "percent": 99.2,
+   "days_left": 3
+  },
+  {
+   "year": 2027,
+   "day": 1,
+   "days_in_year": 365,
+   "percent": 0.3,
+   "days_left": 364
+  },
+  {
+   "year": 2027,
+   "day": 3,
+   "days_in_year": 365,
+   "percent": 0.8,
+   "days_left": 362
+  },
+  {
+   "year": 2028,
+   "day": 366,
+   "days_in_year": 366,
+   "percent": 100.0,
+   "days_left": 0
+  },
+  {
+   "year": 2007,
+   "day": 273,
+   "days_in_year": 365,
+   "percent": 74.8,
+   "days_left": 92
+  },
+  {
+   "year": 2076,
+   "day": 86,
+   "days_in_year": 366,
+   "percent": 23.5,
+   "days_left": 280
+  },
+  {
+   "year": 2002,
+   "day": 157,
+   "days_in_year": 365,
+   "percent": 43.0,
+   "days_left": 208
+  },
+  {
+   "year": 2032,
+   "day": 83,
+   "days_in_year": 366,
+   "percent": 22.7,
+   "days_left": 283
+  },
+  {
+   "year": 2050,
+   "day": 239,
+   "days_in_year": 365,
+   "percent": 65.5,
+   "days_left": 126
+  },
+  {
+   "year": 1974,
+   "day": 138,
+   "days_in_year": 365,
+   "percent": 37.8,
+   "days_left": 227
+  },
+  {
+   "year": 2037,
+   "day": 110,
+   "days_in_year": 365,
+   "percent": 30.1,
+   "days_left": 255
+  },
+  {
+   "year": 2012,
+   "day": 140,
+   "days_in_year": 366,
+   "percent": 38.3,
+   "days_left": 226
+  },
+  {
+   "year": 2076,
+   "day": 366,
+   "days_in_year": 366,
+   "percent": 100.0,
+   "days_left": 0
+  },
+  {
+   "year": 2041,
+   "day": 80,
+   "days_in_year": 365,
+   "percent": 21.9,
+   "days_left": 285
+  },
+  {
+   "year": 2044,
+   "day": 14,
+   "days_in_year": 366,
+   "percent": 3.8,
+   "days_left": 352
+  },
+  {
+   "year": 2020,
+   "day": 62,
+   "days_in_year": 366,
+   "percent": 16.9,
+   "days_left": 304
+  },
+  {
+   "year": 2038,
+   "day": 132,
+   "days_in_year": 365,
+   "percent": 36.2,
+   "days_left": 233
+  },
+  {
+   "year": 2055,
+   "day": 364,
+   "days_in_year": 365,
+   "percent": 99.7,
+   "days_left": 1
+  },
+  {
+   "year": 1997,
+   "day": 176,
+   "days_in_year": 365,
+   "percent": 48.2,
+   "days_left": 189
+  },
+  {
+   "year": 2072,
+   "day": 267,
+   "days_in_year": 366,
+   "percent": 73.0,
+   "days_left": 99
+  },
+  {
+   "year": 1977,
+   "day": 92,
+   "days_in_year": 365,
+   "percent": 25.2,
+   "days_left": 273
+  },
+  {
+   "year": 2035,
+   "day": 333,
+   "days_in_year": 365,
+   "percent": 91.2,
+   "days_left": 32
+  },
+  {
+   "year": 1993,
+   "day": 179,
+   "days_in_year": 365,
+   "percent": 49.0,
+   "days_left": 186
+  },
+  {
+   "year": 1975,
+   "day": 182,
+   "days_in_year": 365,
+   "percent": 49.9,
+   "days_left": 183
+  },
+  {
+   "year": 1996,
+   "day": 156,
+   "days_in_year": 366,
+   "percent": 42.6,
+   "days_left": 210
+  },
+  {
+   "year": 1982,
+   "day": 64,
+   "days_in_year": 365,
+   "percent": 17.5,
+   "days_left": 301
+  },
+  {
+   "year": 1984,
+   "day": 315,
+   "days_in_year": 366,
+   "percent": 86.1,
+   "days_left": 51
+  },
+  {
+   "year": 2076,
+   "day": 280,
+   "days_in_year": 366,
+   "percent": 76.5,
+   "days_left": 86
+  },
+  {
+   "year": 2046,
+   "day": 117,
+   "days_in_year": 365,
+   "percent": 32.1,
+   "days_left": 248
+  },
+  {
+   "year": 2052,
+   "day": 138,
+   "days_in_year": 366,
+   "percent": 37.7,
+   "days_left": 228
+  },
+  {
+   "year": 2052,
+   "day": 76,
+   "days_in_year": 366,
+   "percent": 20.8,
+   "days_left": 290
+  },
+  {
+   "year": 1992,
+   "day": 182,
+   "days_in_year": 366,
+   "percent": 49.7,
+   "days_left": 184
+  },
+  {
+   "year": 2057,
+   "day": 35,
+   "days_in_year": 365,
+   "percent": 9.6,
+   "days_left": 330
+  },
+  {
+   "year": 1972,
+   "day": 182,
+   "days_in_year": 366,
+   "percent": 49.7,
+   "days_left": 184
+  },
+  {
+   "year": 2014,
+   "day": 182,
+   "days_in_year": 365,
+   "percent": 49.9,
+   "days_left": 183
+  },
+  {
+   "year": 1990,
+   "day": 91,
+   "days_in_year": 365,
+   "percent": 24.9,
+   "days_left": 274
+  },
+  {
+   "year": 1981,
+   "day": 333,
+   "days_in_year": 365,
+   "percent": 91.2,
+   "days_left": 32
+  },
+  {
+   "year": 2005,
+   "day": 233,
+   "days_in_year": 365,
+   "percent": 63.8,
+   "days_left": 132
+  },
+  {
+   "year": 2059,
+   "day": 25,
+   "days_in_year": 365,
+   "percent": 6.8,
+   "days_left": 340
+  },
+  {
+   "year": 2005,
+   "day": 26,
+   "days_in_year": 365,
+   "percent": 7.1,
+   "days_left": 339
+  },
+  {
+   "year": 2078,
+   "day": 35,
+   "days_in_year": 365,
+   "percent": 9.6,
+   "days_left": 330
+  },
+  {
+   "year": 2045,
+   "day": 17,
+   "days_in_year": 365,
+   "percent": 4.7,
+   "days_left": 348
+  },
+  {
+   "year": 2040,
+   "day": 167,
+   "days_in_year": 366,
+   "percent": 45.6,
+   "days_left": 199
+  },
+  {
+   "year": 2075,
+   "day": 216,
+   "days_in_year": 365,
+   "percent": 59.2,
+   "days_left": 149
+  },
+  {
+   "year": 2042,
+   "day": 239,
+   "days_in_year": 365,
+   "percent": 65.5,
+   "days_left": 126
+  },
+  {
+   "year": 2002,
+   "day": 266,
+   "days_in_year": 365,
+   "percent": 72.9,
+   "days_left": 99
+  },
+  {
+   "year": 2074,
+   "day": 30,
+   "days_in_year": 365,
+   "percent": 8.2,
+   "days_left": 335
+  },
+  {
+   "year": 2028,
+   "day": 349,
+   "days_in_year": 366,
+   "percent": 95.4,
+   "days_left": 17
+  },
+  {
+   "year": 2031,
+   "day": 15,
+   "days_in_year": 365,
+   "percent": 4.1,
+   "days_left": 350
+  },
+  {
+   "year": 2022,
+   "day": 200,
+   "days_in_year": 365,
+   "percent": 54.8,
+   "days_left": 165
+  },
+  {
+   "year": 2026,
+   "day": 276,
+   "days_in_year": 365,
+   "percent": 75.6,
+   "days_left": 89
+  },
+  {
+   "year": 1999,
+   "day": 260,
+   "days_in_year": 365,
+   "percent": 71.2,
+   "days_left": 105
+  },
+  {
+   "year": 2021,
+   "day": 38,
+   "days_in_year": 365,
+   "percent": 10.4,
+   "days_left": 327
+  },
+  {
+   "year": 1971,
+   "day": 322,
+   "days_in_year": 365,
+   "percent": 88.2,
+   "days_left": 43
+  },
+  {
+   "year": 2000,
+   "day": 58,
+   "days_in_year": 366,
+   "percent": 15.8,
+   "days_left": 308
+  },
+  {
+   "year": 2078,
+   "day": 314,
+   "days_in_year": 365,
+   "percent": 86.0,
+   "days_left": 51
+  },
+  {
+   "year": 1997,
+   "day": 101,
+   "days_in_year": 365,
+   "percent": 27.7,
+   "days_left": 264
+  },
+  {
+   "year": 1982,
+   "day": 123,
+   "days_in_year": 365,
+   "percent": 33.7,
+   "days_left": 242
+  },
+  {
+   "year": 2079,
+   "day": 179,
+   "days_in_year": 365,
+   "percent": 49.0,
+   "days_left": 186
+  },
+  {
+   "year": 2076,
+   "day": 109,
+   "days_in_year": 366,
+   "percent": 29.8,
+   "days_left": 257
+  },
+  {
+   "year": 2038,
+   "day": 35,
+   "days_in_year": 365,
+   "percent": 9.6,
+   "days_left": 330
+  },
+  {
+   "year": 2002,
+   "day": 143,
+   "days_in_year": 365,
+   "percent": 39.2,
+   "days_left": 222
+  },
+  {
+   "year": 2063,
+   "day": 235,
+   "days_in_year": 365,
+   "percent": 64.4,
+   "days_left": 130
+  },
+  {
+   "year": 2048,
+   "day": 230,
+   "days_in_year": 366,
+   "percent": 62.8,
+   "days_left": 136
+  },
+  {
+   "year": 2003,
+   "day": 306,
+   "days_in_year": 365,
+   "percent": 83.8,
+   "days_left": 59
+  },
+  {
+   "year": 2026,
+   "day": 331,
+   "days_in_year": 365,
+   "percent": 90.7,
+   "days_left": 34
+  },
+  {
+   "year": 2079,
+   "day": 183,
+   "days_in_year": 365,
+   "percent": 50.1,
+   "days_left": 182
+  },
+  {
+   "year": 2064,
+   "day": 311,
+   "days_in_year": 366,
+   "percent": 85.0,
+   "days_left": 55
+  },
+  {
+   "year": 2059,
+   "day": 180,
+   "days_in_year": 365,
+   "percent": 49.3,
+   "days_left": 185
+  },
+  {
+   "year": 2033,
+   "day": 360,
+   "days_in_year": 365,
+   "percent": 98.6,
+   "days_left": 5
+  },
+  {
+   "year": 1981,
+   "day": 53,
+   "days_in_year": 365,
+   "percent": 14.5,
+   "days_left": 312
+  },
+  {
+   "year": 2048,
+   "day": 84,
+   "days_in_year": 366,
+   "percent": 23.0,
+   "days_left": 282
+  },
+  {
+   "year": 2019,
+   "day": 69,
+   "days_in_year": 365,
+   "percent": 18.9,
+   "days_left": 296
+  },
+  {
+   "year": 2077,
+   "day": 311,
+   "days_in_year": 365,
+   "percent": 85.2,
+   "days_left": 54
+  },
+  {
+   "year": 2051,
+   "day": 289,
+   "days_in_year": 365,
+   "percent": 79.2,
+   "days_left": 76
+  },
+  {
+   "year": 2048,
+   "day": 91,
+   "days_in_year": 366,
+   "percent": 24.9,
+   "days_left": 275
+  },
+  {
+   "year": 2035,
+   "day": 51,
+   "days_in_year": 365,
+   "percent": 14.0,
+   "days_left": 314
+  },
+  {
+   "year": 2072,
+   "day": 292,
+   "days_in_year": 366,
+   "percent": 79.8,
+   "days_left": 74
+  },
+  {
+   "year": 2008,
+   "day": 250,
+   "days_in_year": 366,
+   "percent": 68.3,
+   "days_left": 116
+  },
+  {
+   "year": 1996,
+   "day": 293,
+   "days_in_year": 366,
+   "percent": 80.1,
+   "days_left": 73
+  },
+  {
+   "year": 2019,
+   "day": 42,
+   "days_in_year": 365,
+   "percent": 11.5,
+   "days_left": 323
+  },
+  {
+   "year": 1992,
+   "day": 75,
+   "days_in_year": 366,
+   "percent": 20.5,
+   "days_left": 291
+  },
+  {
+   "year": 2015,
+   "day": 74,
+   "days_in_year": 365,
+   "percent": 20.3,
+   "days_left": 291
+  },
+  {
+   "year": 2003,
+   "day": 171,
+   "days_in_year": 365,
+   "percent": 46.8,
+   "days_left": 194
+  },
+  {
+   "year": 1970,
+   "day": 133,
+   "days_in_year": 365,
+   "percent": 36.4,
+   "days_left": 232
+  },
+  {
+   "year": 1987,
+   "day": 78,
+   "days_in_year": 365,
+   "percent": 21.4,
+   "days_left": 287
+  },
+  {
+   "year": 2023,
+   "day": 193,
+   "days_in_year": 365,
+   "percent": 52.9,
+   "days_left": 172
+  },
+  {
+   "year": 2041,
+   "day": 233,
+   "days_in_year": 365,
+   "percent": 63.8,
+   "days_left": 132
+  },
+  {
+   "year": 2071,
+   "day": 343,
+   "days_in_year": 365,
+   "percent": 94.0,
+   "days_left": 22
+  },
+  {
+   "year": 1975,
+   "day": 325,
+   "days_in_year": 365,
+   "percent": 89.0,
+   "days_left": 40
+  },
+  {
+   "year": 2025,
+   "day": 308,
+   "days_in_year": 365,
+   "percent": 84.4,
+   "days_left": 57
+  },
+  {
+   "year": 2012,
+   "day": 310,
+   "days_in_year": 366,
+   "percent": 84.7,
+   "days_left": 56
+  },
+  {
+   "year": 2026,
+   "day": 300,
+   "days_in_year": 365,
+   "percent": 82.2,
+   "days_left": 65
+  },
+  {
+   "year": 2002,
+   "day": 240,
+   "days_in_year": 365,
+   "percent": 65.8,
+   "days_left": 125
+  },
+  {
+   "year": 1983,
+   "day": 198,
+   "days_in_year": 365,
+   "percent": 54.2,
+   "days_left": 167
+  },
+  {
+   "year": 2021,
+   "day": 256,
+   "days_in_year": 365,
+   "percent": 70.1,
+   "days_left": 109
+  },
+  {
+   "year": 2014,
+   "day": 209,
+   "days_in_year": 365,
+   "percent": 57.3,
+   "days_left": 156
+  },
+  {
+   "year": 2017,
+   "day": 101,
+   "days_in_year": 365,
+   "percent": 27.7,
+   "days_left": 264
+  },
+  {
+   "year": 1996,
+   "day": 164,
+   "days_in_year": 366,
+   "percent": 44.8,
+   "days_left": 202
+  },
+  {
+   "year": 2056,
+   "day": 16,
+   "days_in_year": 366,
+   "percent": 4.4,
+   "days_left": 350
+  },
+  {
+   "year": 1972,
+   "day": 206,
+   "days_in_year": 366,
+   "percent": 56.3,
+   "days_left": 160
+  },
+  {
+   "year": 2039,
+   "day": 39,
+   "days_in_year": 365,
+   "percent": 10.7,
+   "days_left": 326
+  },
+  {
+   "year": 2037,
+   "day": 182,
+   "days_in_year": 365,
+   "percent": 49.9,
+   "days_left": 183
+  },
+  {
+   "year": 2018,
+   "day": 148,
+   "days_in_year": 365,
+   "percent": 40.5,
+   "days_left": 217
+  },
+  {
+   "year": 2026,
+   "day": 93,
+   "days_in_year": 365,
+   "percent": 25.5,
+   "days_left": 272
+  },
+  {
+   "year": 2043,
+   "day": 364,
+   "days_in_year": 365,
+   "percent": 99.7,
+   "days_left": 1
+  },
+  {
+   "year": 1994,
+   "day": 331,
+   "days_in_year": 365,
+   "percent": 90.7,
+   "days_left": 34
+  },
+  {
+   "year": 2049,
+   "day": 176,
+   "days_in_year": 365,
+   "percent": 48.2,
+   "days_left": 189
+  },
+  {
+   "year": 2033,
+   "day": 215,
+   "days_in_year": 365,
+   "percent": 58.9,
+   "days_left": 150
+  },
+  {
+   "year": 2013,
+   "day": 62,
+   "days_in_year": 365,
+   "percent": 17.0,
+   "days_left": 303
+  },
+  {
+   "year": 2015,
+   "day": 210,
+   "days_in_year": 365,
+   "percent": 57.5,
+   "days_left": 155
+  },
+  {
+   "year": 2050,
+   "day": 306,
+   "days_in_year": 365,
+   "percent": 83.8,
+   "days_left": 59
+  },
+  {
+   "year": 2060,
+   "day": 107,
+   "days_in_year": 366,
+   "percent": 29.2,
+   "days_left": 259
+  },
+  {
+   "year": 2024,
+   "day": 131,
+   "days_in_year": 366,
+   "percent": 35.8,
+   "days_left": 235
+  },
+  {
+   "year": 2010,
+   "day": 181,
+   "days_in_year": 365,
+   "percent": 49.6,
+   "days_left": 184
+  },
+  {
+   "year": 2060,
+   "day": 324,
+   "days_in_year": 366,
+   "percent": 88.5,
+   "days_left": 42
+  },
+  {
+   "year": 2072,
+   "day": 42,
+   "days_in_year": 366,
+   "percent": 11.5,
+   "days_left": 324
+  },
+  {
+   "year": 2040,
+   "day": 44,
+   "days_in_year": 366,
+   "percent": 12.0,
+   "days_left": 322
+  },
+  {
+   "year": 2017,
+   "day": 292,
+   "days_in_year": 365,
+   "percent": 80.0,
+   "days_left": 73
+  },
+  {
+   "year": 1971,
+   "day": 190,
+   "days_in_year": 365,
+   "percent": 52.1,
+   "days_left": 175
+  },
+  {
+   "year": 1975,
+   "day": 170,
+   "days_in_year": 365,
+   "percent": 46.6,
+   "days_left": 195
+  },
+  {
+   "year": 1973,
+   "day": 318,
+   "days_in_year": 365,
+   "percent": 87.1,
+   "days_left": 47
+  },
+  {
+   "year": 1983,
+   "day": 135,
+   "days_in_year": 365,
+   "percent": 37.0,
+   "days_left": 230
+  },
+  {
+   "year": 2050,
+   "day": 363,
+   "days_in_year": 365,
+   "percent": 99.5,
+   "days_left": 2
+  }
+ ]
+}

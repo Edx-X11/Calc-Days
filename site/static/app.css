@@ -1,0 +1,41 @@
+/* EDX Days: the year ring, the date reader, gaps and countdowns. Colours from base.css (E_DX Rose / Rose Dawn). */
+.ring-wrap { margin: 0; display: grid; justify-items: center; gap: 10px; }
+.ring { width: min(360px, 80vw); height: auto; overflow: visible; }
+.ring .track { fill: none; stroke: var(--night3); stroke-width: 16; }
+.ring .done { fill: none; stroke: var(--rose); stroke-width: 16; stroke-linecap: round; }
+.ring .tick { stroke: var(--night0); stroke-width: 2.5; }
+.ring .mlabel { fill: var(--fog); font: 600 10px var(--sans); text-anchor: middle; dominant-baseline: middle; }
+.ring .pct { fill: var(--bright); font: 600 40px var(--serif); text-anchor: middle; }
+.ring .sub { fill: var(--dim); font: 400 12.5px var(--sans); text-anchor: middle; }
+.ring .mark { fill: var(--clear); stroke: var(--night0); stroke-width: 2; }
+.ring .now { fill: var(--blush); stroke: var(--night0); stroke-width: 3; }
+.ring-caption { color: var(--dim); text-align: center; max-width: 26em; }
+.examples { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; color: var(--fog); margin: 12px 0 18px; }
+.examples button { font: 0.92rem var(--mono); color: var(--rose); background: var(--night1); border: 1px solid var(--night3); border-radius: 999px; padding: 6px 12px; min-height: 36px; cursor: pointer; }
+.examples button:hover { border-color: var(--rose); }
+#date-in, #from-in, #to-in { font-size: 1.15rem; max-width: 640px; }
+.result { max-width: 900px; }
+.result .when { font: 600 clamp(1.5rem, 3.5vw, 2.1rem)/1.2 var(--serif); color: var(--bright); margin: 0 0 4px; }
+.result .gap { color: var(--clear); font-weight: 600; margin: 0 0 14px; }
+.result .bad { color: var(--thunder); margin: 0; }
+.chips { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; margin: 0; }
+.chips div { background: var(--night2); border-radius: 10px; padding: 10px 12px; }
+.chips dt { color: var(--fog); font-size: 0.85rem; }
+.chips dd { margin: 2px 0 0; color: var(--ink); font: 600 1.2rem var(--sans); }
+.yearbar { height: 10px; border-radius: 6px; background: var(--night3); overflow: hidden; margin: 14px 0 4px; }
+.yearbar i { display: block; height: 100%; background: linear-gradient(90deg, var(--deep), var(--rose)); }
+.share { margin-top: 12px; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px 20px; max-width: 900px; margin-bottom: 16px; }
+.countdowns { list-style: none; padding: 0; margin: 0 0 18px; display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; }
+.countdowns li { background: var(--night1); border: 1px solid var(--night3); border-radius: 12px; padding: 14px 16px; display: grid; gap: 2px; position: relative; }
+.countdowns .n { font: 600 2rem/1.1 var(--serif); color: var(--bright); }
+.countdowns .n small { font: 400 1rem var(--sans); color: var(--dim); margin-left: 4px; }
+.countdowns .what { color: var(--rose); font-weight: 600; }
+.countdowns .on { color: var(--fog); font-size: 0.92rem; }
+.countdowns li.today { border-color: var(--clear); }
+.countdowns li.today .n { color: var(--clear); }
+.countdowns .x { position: absolute; top: 6px; right: 6px; width: 36px; height: 36px; border: 0; background: none; color: var(--fog); cursor: pointer; border-radius: 8px; font-size: 1.1rem; }
+.countdowns .x:hover { color: var(--thunder); background: var(--night2); }
+.add { display: grid; grid-template-columns: 1fr 1fr auto; gap: 12px; align-items: end; max-width: 900px; }
+.cd-hint { grid-column: 1 / -1; margin: 0; color: var(--fog); font-size: 0.92rem; min-height: 1.2em; }
+@media (max-width: 640px) { .add { grid-template-columns: 1fr; } }

@@ -1,0 +1,62 @@
+# Text, the date it's read on (today), and the date it means (or "none"). The Python package and the website
+# both read every line the same way. Numbers-only dates are day/month/year.
+5/5/2020	2026-12-14	2020-05-05
+05-05-2020	2026-12-14	2020-05-05
+5.5.20	2026-12-14	2020-05-05
+5 5	2026-12-14	2026-05-05
+2020-05-05	2026-12-14	2020-05-05
+2026-2-29	2026-12-14	none
+5 May 2020	2026-12-14	2020-05-05
+5th May 2020	2026-12-14	2020-05-05
+May 5th 2020	2026-12-14	2020-05-05
+May 5th, 2020	2026-12-14	2020-05-05
+the 5th of May twenty twenty	2026-12-14	2020-05-05
+twenty first of March nineteen ninety nine	2026-12-14	1999-03-21
+the first of june two thousand and four	2026-12-14	2004-06-01
+3 sept twenty oh five	2026-12-14	2005-09-03
+Monday 5 May 2020	2026-12-14	2020-05-05
+5 May	2026-12-14	2026-05-05
+dec 25	2026-12-14	2026-12-25
+29 feb 2024	2026-12-14	2024-02-29
+29 feb 2023	2026-12-14	none
+31 april 2026	2026-12-14	none
+32 jan 2026	2026-12-14	none
+today	2026-12-14	2026-12-14
+Tomorrow	2026-12-14	2026-12-15
+yesterday	2026-12-14	2026-12-13
+the day after tomorrow	2026-12-14	2026-12-16
+in 3 days	2026-12-14	2026-12-17
+in three weeks	2026-12-14	2027-01-04
+in a fortnight	2026-12-14	2026-12-28
+a week ago	2026-12-14	2026-12-07
+10 days ago	2026-12-14	2026-12-04
+2 weeks from now	2026-12-14	2026-12-28
+in twenty one days	2026-12-14	2027-01-04
+next friday	2026-12-14	2026-12-18
+next monday	2026-12-14	2026-12-21
+this monday	2026-12-14	2026-12-14
+last monday	2026-12-14	2026-12-07
+last sunday	2026-12-14	2026-12-13
+friday	2026-12-14	2026-12-18
+christmas	2026-12-14	2026-12-25
+Christmas Eve	2026-12-14	2026-12-24
+christmas 2027	2026-12-14	2027-12-25
+xmas twenty twenty seven	2026-12-14	2027-12-25
+boxing day	2026-12-14	2026-12-26
+hogmanay	2026-12-14	2026-12-31
+new year's eve	2026-12-14	2026-12-31
+new years day 2027	2026-12-14	2027-01-01
+burns night	2026-12-14	2026-01-25
+St Andrew’s Day	2026-12-14	2026-11-30
+bonfire night	2026-12-14	2026-11-05
+halloween 2025	2026-12-14	2025-10-31
+valentine's day	2026-12-14	2026-02-14
+easter	2026-12-14	2026-04-05
+easter 2027	2026-12-14	2027-03-28
+easter sunday 2025	2026-12-14	2025-04-20
+easter 2038	2026-12-14	2038-04-25
+easter 2285	2026-12-14	2285-03-22
+	2026-12-14	none
+hello	2026-12-14	none
+5 may 2020 and more	2026-12-14	none
+next blursday	2026-12-14	none
