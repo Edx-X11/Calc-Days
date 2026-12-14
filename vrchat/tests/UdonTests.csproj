@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Compiles the world tools' plain C# rules (the same files Unity and UdonSharp compile) as an ordinary .NET
+       program and checks them against the reference answers. Run from the repository root: dotnet run, project vrchat/tests, with the root folder as its argument. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Nullable>disable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="../unity/Assets/EDX Assets/Days/EDXDays.cs" />
+    <Compile Include="../unity/Assets/EDX Assets/Days/SeasonRules.cs" />
+  </ItemGroup>
+</Project>

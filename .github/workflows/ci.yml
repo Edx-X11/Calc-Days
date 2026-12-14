@@ -1,0 +1,71 @@
+name: CI
+
+# Every push and pull request: the Python package's tests on the oldest and newest Python it supports, the website's
+# date code against the same spec/ files, an install of the days command, and a check that the site has every file.
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  python:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.10', '3.13']
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Tests
+        run: python -m unittest discover -s tests -v
+      - name: Install the days command and try it
+        run: |
+          pip install .
+          days until christmas --today 2026-12-14 | grep -qx "11 days until Friday 25 December 2026."
+          days progress --json --today 2026-12-14
+      - name: The website's test file is up to date
+        run: |
+          python tools/make-count-vectors.py
+          git diff --exit-code spec/count-vectors.json
+
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+      - name: Test the website's date code
+        run: node --test test/*.test.js
+      - name: Build and check the site
+        run: |
+          mkdir -p _site && cp -r site/. _site/ && touch _site/.nojekyll
+          tools/check-site.sh _site
+
+  vrchat:
+    # The VRChat package (EDX Days for VRChat): its C# date rules compiled and tested with .NET against
+    # spec/count-vectors.json and the Python package, a check for C# that UdonSharp can't compile, and the package built.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '8.0.x'
+      - name: Generated files are up to date
+        run: |
+          python vrchat/make_metas.py
+          python vrchat/tests/make_vectors.py
+          git status --porcelain
+          test -z "$(git status --porcelain)"
+      - name: Udon check
+        run: python vrchat/udon_lint.py
+      - name: Build the VCC package and .unitypackage
+        run: python vrchat/build.py all
+      - name: Test the C# rules
+        run: dotnet run --project vrchat/tests -c Release -- .

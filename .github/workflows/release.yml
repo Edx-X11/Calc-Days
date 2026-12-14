@@ -1,0 +1,53 @@
+name: Release
+
+# When the version in pyproject.toml reaches main without a release yet, this tests it, builds the wheel and source
+# package, and publishes a GitHub release tagged v<version> with both attached and the changelog entry as notes.
+# Bump the version (and its CHANGELOG.md entry, if there is one) in a pull request, merge, and it's out.
+on:
+  push:
+    branches: [main]
+    paths: ['pyproject.toml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Read the version
+        id: v
+        run: echo "version=$(python3 -c "import tomllib;print(tomllib.load(open('pyproject.toml','rb'))['project']['version'])")" >> "$GITHUB_OUTPUT"
+      - name: Already released?
+        id: tag
+        run: |
+          if git rev-parse -q --verify "refs/tags/v${{ steps.v.outputs.version }}" >/dev/null; then echo "skip=true" >> "$GITHUB_OUTPUT"; else echo "skip=false" >> "$GITHUB_OUTPUT"; fi
+      - name: Test and build
+        if: steps.tag.outputs.skip == 'false'
+        run: |
+          python3 -m pip install --quiet build
+          python3 -m unittest discover -s tests -q
+          python3 -m build --outdir pydist
+          (cd pydist && sha256sum * > SHA256SUMS.txt)
+      - name: Publish the release
+        if: steps.tag.outputs.skip == 'false'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          V: ${{ steps.v.outputs.version }}
+        run: |
+          notes="$(python3 - <<'PY'
+          import os, re
+          v = os.environ["V"]
+          text = open("CHANGELOG.md", encoding="utf-8").read() if os.path.exists("CHANGELOG.md") else ""
+          m = re.search(r"^## \[?" + re.escape(v) + r"\b.*?$(.*?)(?=^## |\Z)", text, re.S | re.M)
+          print(m.group(1).strip() if m else "Version " + v + ".")
+          PY
+          )"
+          gh release create "v$V" pydist/* --title "v$V" --notes "$notes" --target "$GITHUB_SHA"

@@ -1,0 +1,15 @@
+{
+  "name": "com.edx-x11.days",
+  "displayName": "EDX Days for VRChat",
+  "version": "1.0.0",
+  "url": "https://days.etworks.xyz/vpm/com.edx-x11.days-1.0.0.zip",
+  "unity": "2022.3",
+  "description": "Dates for VRChat worlds: a Days Board with a year ring and countdowns you choose (Christmas, Hogmanay, Burns Night, Easter, your own events), EDX Seasonal to switch objects on by date (decorations for Christmas, pumpkins for Halloween), and EDXDays for your own scripts. Uses each player's own clock. After adding it, use EDX Assets > Days.",
+  "author": { "name": "Maddie/Matta (E_DX)", "url": "https://maddie.etworks.xyz/" },
+  "license": "MIT",
+  "licensesUrl": "https://github.com/Edx-X11/Calc-Days/blob/main/LICENSE",
+  "documentationUrl": "https://github.com/Edx-X11/Calc-Days/wiki/VRChat",
+  "changelogUrl": "https://github.com/Edx-X11/Calc-Days/blob/main/vrchat/vpm/com.edx-x11.days/CHANGELOG.md",
+  "keywords": ["vrchat", "udon", "udonsharp", "date", "countdown", "seasonal", "christmas", "world"],
+  "vpmDependencies": { "com.vrchat.worlds": ">=3.10.4", "com.edx-x11.udoncore": ">=1.0.0" }
+}

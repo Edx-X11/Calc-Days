@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edx-days"
+version = "2.0.0"
+description = "Read a date written any way you'd say it, and count the days around it."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Maddie/Matta (E_DX)" }]
+requires-python = ">=3.10"
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent"]
+
+[project.urls]
+Homepage = "https://days.etworks.xyz/"
+Source = "https://github.com/Edx-X11/Calc-Days"
+
+[project.scripts]
+days = "edx_days.cli:main"
+
+[tool.setuptools]
+packages = ["edx_days"]
