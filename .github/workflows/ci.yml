@@ -44,3 +44,28 @@ jobs:
         run: |
           mkdir -p _site && cp -r site/. _site/ && touch _site/.nojekyll
           tools/check-site.sh _site
+
+  vrchat:
+    # The VRChat package (EDX Days for VRChat): its C# date rules compiled and tested with .NET against
+    # spec/count-vectors.json and the Python package, a check for C# that UdonSharp can't compile, and the package built.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: '8.0.x'
+      - name: Generated files are up to date
+        run: |
+          python vrchat/make_metas.py
+          python vrchat/tests/make_vectors.py
+          git status --porcelain
+          test -z "$(git status --porcelain)"
+      - name: Udon check
+        run: python vrchat/udon_lint.py
+      - name: Build the VCC package and .unitypackage
+        run: python vrchat/build.py all
+      - name: Test the C# rules
+        run: dotnet run --project vrchat/tests -c Release -- .

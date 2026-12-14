@@ -1,0 +1,9 @@
+{
+  "pages": "https://days.etworks.xyz",
+  "listingName": "E_DX: EDX Days for VRChat",
+  "listingId": "xyz.etworks.days.vpm",
+  "alsoList": ["https://seeds.etworks.xyz/vpm.json"],
+  "packages": [
+    { "name": "com.edx-x11.days", "folder": "Days", "unitypackage": "EDX-Days.unitypackage" }
+  ]
+}

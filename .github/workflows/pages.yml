@@ -4,7 +4,7 @@ name: Pages
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'tools/**', '.github/workflows/pages.yml']
+    paths: ['site/**', 'tools/**', 'vrchat/**', '.github/workflows/pages.yml']
   workflow_dispatch:
 
 permissions:
@@ -30,6 +30,12 @@ jobs:
         run: |
           mkdir -p _site && cp -r site/. _site/ && touch _site/.nojekyll
           tools/check-site.sh _site
+      - name: Build the VRChat package (VCC listing and .unitypackage)
+        run: |
+          python3 vrchat/build.py all
+          cp dist/vpm.json _site/vpm.json
+          cp -r dist/vpm _site/vpm
+          mkdir -p _site/vrchat && cp dist/*.unitypackage _site/vrchat/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
